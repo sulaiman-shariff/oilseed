@@ -1,65 +1,179 @@
-import Image from "next/image";
+import Link from 'next/link';
 
-export default function Home() {
+export default function LandingPage() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
+    <div className="min-h-screen bg-gradient-to-b from-green-50 to-white">
+      {/* Header */}
+      <header className="bg-white shadow-sm">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+          <div className="flex justify-between items-center">
+            <div className="flex items-center">
+              <span className="text-2xl font-bold text-green-600">🌾 Oilseed Advisor</span>
+            </div>
+            <nav className="flex gap-4">
+              <Link href="/farmer" className="text-gray-600 hover:text-green-600">
+                Farmer Login
+              </Link>
+              <Link href="/stakeholder" className="text-gray-600 hover:text-green-600">
+                Stakeholder Login
+              </Link>
+            </nav>
+          </div>
+        </div>
+      </header>
+
+      {/* Hero Section */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+        <div className="text-center">
+          <h1 className="text-5xl font-bold text-gray-900 mb-6">
+            Smart Agriculture Advisory Platform
           </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
+          <p className="text-xl text-gray-600 mb-12 max-w-3xl mx-auto">
+            Empowering oilseed farmers with AI-powered insights, real-time monitoring,
+            satellite imagery, and market intelligence to maximize yields and profits.
+          </p>
+          
+          <div className="flex justify-center gap-6">
+            <Link
+              href="/farmer"
+              className="bg-green-600 text-white px-8 py-4 rounded-lg text-lg font-semibold hover:bg-green-700 transition"
             >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
+              Login as Farmer
+            </Link>
+            <Link
+              href="/stakeholder"
+              className="bg-blue-600 text-white px-8 py-4 rounded-lg text-lg font-semibold hover:bg-blue-700 transition"
             >
-              Learning
-            </a>{" "}
-            center.
+              Login as Stakeholder
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* Features Section */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+        <h2 className="text-3xl font-bold text-center text-gray-900 mb-12">
+          Platform Features
+        </h2>
+        
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <FeatureCard
+            icon="🌤️"
+            title="Weather Forecasts"
+            description="7-day weather predictions with rainfall, temperature, and humidity data"
+          />
+          <FeatureCard
+            icon="🛰️"
+            title="Satellite Imagery"
+            description="Real-time Sentinel-2 satellite images and NDVI analysis for crop health"
+          />
+          <FeatureCard
+            icon="🌱"
+            title="Soil Health"
+            description="Soil testing data with NPK levels and fertilizer recommendations"
+          />
+          <FeatureCard
+            icon="📊"
+            title="Yield Forecasting"
+            description="AI-powered yield predictions with confidence intervals and advisories"
+          />
+          <FeatureCard
+            icon="💰"
+            title="Market Prices"
+            description="Real-time mandi prices with 30-day forecasts and selling recommendations"
+          />
+          <FeatureCard
+            icon="📡"
+            title="Sensor Monitoring"
+            description="Real-time soil moisture and temperature monitoring"
+          />
+          <FeatureCard
+            icon="🏛️"
+            title="Government Schemes"
+            description="PM-KISAN, PMFBY, and other agricultural schemes information"
+          />
+          <FeatureCard
+            icon="🌍"
+            title="Multilingual"
+            description="Available in Hindi, English, Marathi, Gujarati, and Punjabi"
+          />
+        </div>
+      </section>
+
+      {/* How It Works */}
+      <section className="bg-green-50 py-16">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 className="text-3xl font-bold text-center text-gray-900 mb-12">
+            How It Works
+          </h2>
+          
+          <div className="grid md:grid-cols-3 gap-8">
+            <StepCard
+              number="1"
+              title="Register Your Fields"
+              description="Add your fields with location, crop variety, and sowing date"
+            />
+            <StepCard
+              number="2"
+              title="Get Insights"
+              description="Receive real-time weather, satellite, and soil health data"
+            />
+            <StepCard
+              number="3"
+              title="Take Action"
+              description="Follow AI-powered recommendations to maximize your yield"
+            />
+          </div>
+        </div>
+      </section>
+
+      {/* CTA Section */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 text-center">
+        <h2 className="text-3xl font-bold text-gray-900 mb-6">
+          Ready to Transform Your Farming?
+        </h2>
+        <p className="text-xl text-gray-600 mb-8">
+          Join thousands of farmers already using Oilseed Advisor
+        </p>
+        <Link
+          href="/farmer"
+          className="bg-green-600 text-white px-8 py-4 rounded-lg text-lg font-semibold hover:bg-green-700 transition inline-block"
+        >
+          Get Started Now
+        </Link>
+      </section>
+
+      {/* Footer */}
+      <footer className="bg-gray-900 text-white py-8">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+          <p>&copy; 2024 Oilseed Advisor. All rights reserved.</p>
+          <p className="text-gray-400 mt-2">
+            Empowering farmers with technology for sustainable agriculture
           </p>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
+      </footer>
+    </div>
+  );
+}
+
+function FeatureCard({ icon, title, description }: { icon: string; title: string; description: string }) {
+  return (
+    <div className="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition">
+      <div className="text-4xl mb-4">{icon}</div>
+      <h3 className="text-xl font-semibold text-gray-900 mb-2">{title}</h3>
+      <p className="text-gray-600">{description}</p>
+    </div>
+  );
+}
+
+function StepCard({ number, title, description }: { number: string; title: string; description: string }) {
+  return (
+    <div className="text-center">
+      <div className="inline-flex items-center justify-center w-16 h-16 bg-green-600 text-white rounded-full text-2xl font-bold mb-4">
+        {number}
+      </div>
+      <h3 className="text-xl font-semibold text-gray-900 mb-2">{title}</h3>
+      <p className="text-gray-600">{description}</p>
     </div>
   );
 }

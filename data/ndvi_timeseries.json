@@ -1,0 +1,4552 @@
+[
+  {
+    "fieldId": "1",
+    "data": [
+      {
+        "date": "2024-10-09",
+        "ndvi": 0.199,
+        "daysAfterSowing": 0
+      },
+      {
+        "date": "2024-10-10",
+        "ndvi": 0.175,
+        "daysAfterSowing": 1
+      },
+      {
+        "date": "2024-10-11",
+        "ndvi": 0.255,
+        "daysAfterSowing": 2
+      },
+      {
+        "date": "2024-10-12",
+        "ndvi": 0.229,
+        "daysAfterSowing": 3
+      },
+      {
+        "date": "2024-10-13",
+        "ndvi": 0.214,
+        "daysAfterSowing": 4
+      },
+      {
+        "date": "2024-10-14",
+        "ndvi": 0.236,
+        "daysAfterSowing": 5
+      },
+      {
+        "date": "2024-10-15",
+        "ndvi": 0.218,
+        "daysAfterSowing": 6
+      },
+      {
+        "date": "2024-10-16",
+        "ndvi": 0.284,
+        "daysAfterSowing": 7
+      },
+      {
+        "date": "2024-10-17",
+        "ndvi": 0.257,
+        "daysAfterSowing": 8
+      },
+      {
+        "date": "2024-10-18",
+        "ndvi": 0.214,
+        "daysAfterSowing": 9
+      },
+      {
+        "date": "2024-10-19",
+        "ndvi": 0.285,
+        "daysAfterSowing": 10
+      },
+      {
+        "date": "2024-10-20",
+        "ndvi": 0.275,
+        "daysAfterSowing": 11
+      },
+      {
+        "date": "2024-10-21",
+        "ndvi": 0.306,
+        "daysAfterSowing": 12
+      },
+      {
+        "date": "2024-10-22",
+        "ndvi": 0.268,
+        "daysAfterSowing": 13
+      },
+      {
+        "date": "2024-10-23",
+        "ndvi": 0.298,
+        "daysAfterSowing": 14
+      },
+      {
+        "date": "2024-10-24",
+        "ndvi": 0.275,
+        "daysAfterSowing": 15
+      },
+      {
+        "date": "2024-10-25",
+        "ndvi": 0.269,
+        "daysAfterSowing": 16
+      },
+      {
+        "date": "2024-10-26",
+        "ndvi": 0.275,
+        "daysAfterSowing": 17
+      },
+      {
+        "date": "2024-10-27",
+        "ndvi": 0.31,
+        "daysAfterSowing": 18
+      },
+      {
+        "date": "2024-10-28",
+        "ndvi": 0.269,
+        "daysAfterSowing": 19
+      },
+      {
+        "date": "2024-10-29",
+        "ndvi": 0.324,
+        "daysAfterSowing": 20
+      },
+      {
+        "date": "2024-10-30",
+        "ndvi": 0.307,
+        "daysAfterSowing": 21
+      },
+      {
+        "date": "2024-10-31",
+        "ndvi": 0.295,
+        "daysAfterSowing": 22
+      },
+      {
+        "date": "2024-11-01",
+        "ndvi": 0.363,
+        "daysAfterSowing": 23
+      },
+      {
+        "date": "2024-11-02",
+        "ndvi": 0.346,
+        "daysAfterSowing": 24
+      },
+      {
+        "date": "2024-11-03",
+        "ndvi": 0.345,
+        "daysAfterSowing": 25
+      },
+      {
+        "date": "2024-11-04",
+        "ndvi": 0.302,
+        "daysAfterSowing": 26
+      },
+      {
+        "date": "2024-11-05",
+        "ndvi": 0.356,
+        "daysAfterSowing": 27
+      },
+      {
+        "date": "2024-11-06",
+        "ndvi": 0.396,
+        "daysAfterSowing": 28
+      },
+      {
+        "date": "2024-11-07",
+        "ndvi": 0.417,
+        "daysAfterSowing": 29
+      },
+      {
+        "date": "2024-11-08",
+        "ndvi": 0.38,
+        "daysAfterSowing": 30
+      },
+      {
+        "date": "2024-11-09",
+        "ndvi": 0.438,
+        "daysAfterSowing": 31
+      },
+      {
+        "date": "2024-11-10",
+        "ndvi": 0.405,
+        "daysAfterSowing": 32
+      },
+      {
+        "date": "2024-11-11",
+        "ndvi": 0.433,
+        "daysAfterSowing": 33
+      },
+      {
+        "date": "2024-11-12",
+        "ndvi": 0.509,
+        "daysAfterSowing": 34
+      },
+      {
+        "date": "2024-11-13",
+        "ndvi": 0.486,
+        "daysAfterSowing": 35
+      },
+      {
+        "date": "2024-11-14",
+        "ndvi": 0.544,
+        "daysAfterSowing": 36
+      },
+      {
+        "date": "2024-11-15",
+        "ndvi": 0.5,
+        "daysAfterSowing": 37
+      },
+      {
+        "date": "2024-11-16",
+        "ndvi": 0.492,
+        "daysAfterSowing": 38
+      },
+      {
+        "date": "2024-11-17",
+        "ndvi": 0.526,
+        "daysAfterSowing": 39
+      },
+      {
+        "date": "2024-11-18",
+        "ndvi": 0.559,
+        "daysAfterSowing": 40
+      },
+      {
+        "date": "2024-11-19",
+        "ndvi": 0.621,
+        "daysAfterSowing": 41
+      },
+      {
+        "date": "2024-11-20",
+        "ndvi": 0.623,
+        "daysAfterSowing": 42
+      },
+      {
+        "date": "2024-11-21",
+        "ndvi": 0.594,
+        "daysAfterSowing": 43
+      },
+      {
+        "date": "2024-11-22",
+        "ndvi": 0.607,
+        "daysAfterSowing": 44
+      },
+      {
+        "date": "2024-11-23",
+        "ndvi": 0.624,
+        "daysAfterSowing": 45
+      },
+      {
+        "date": "2024-11-24",
+        "ndvi": 0.658,
+        "daysAfterSowing": 46
+      },
+      {
+        "date": "2024-11-25",
+        "ndvi": 0.627,
+        "daysAfterSowing": 47
+      },
+      {
+        "date": "2024-11-26",
+        "ndvi": 0.708,
+        "daysAfterSowing": 48
+      },
+      {
+        "date": "2024-11-27",
+        "ndvi": 0.698,
+        "daysAfterSowing": 49
+      },
+      {
+        "date": "2024-11-28",
+        "ndvi": 0.683,
+        "daysAfterSowing": 50
+      },
+      {
+        "date": "2024-11-29",
+        "ndvi": 0.73,
+        "daysAfterSowing": 51
+      },
+      {
+        "date": "2024-11-30",
+        "ndvi": 0.734,
+        "daysAfterSowing": 52
+      },
+      {
+        "date": "2024-12-01",
+        "ndvi": 0.706,
+        "daysAfterSowing": 53
+      },
+      {
+        "date": "2024-12-02",
+        "ndvi": 0.701,
+        "daysAfterSowing": 54
+      },
+      {
+        "date": "2024-12-03",
+        "ndvi": 0.741,
+        "daysAfterSowing": 55
+      },
+      {
+        "date": "2024-12-04",
+        "ndvi": 0.731,
+        "daysAfterSowing": 56
+      },
+      {
+        "date": "2024-12-05",
+        "ndvi": 0.715,
+        "daysAfterSowing": 57
+      },
+      {
+        "date": "2024-12-06",
+        "ndvi": 0.728,
+        "daysAfterSowing": 58
+      },
+      {
+        "date": "2024-12-07",
+        "ndvi": 0.776,
+        "daysAfterSowing": 59
+      },
+      {
+        "date": "2024-12-08",
+        "ndvi": 0.735,
+        "daysAfterSowing": 60
+      },
+      {
+        "date": "2024-12-09",
+        "ndvi": 0.777,
+        "daysAfterSowing": 61
+      },
+      {
+        "date": "2024-12-10",
+        "ndvi": 0.806,
+        "daysAfterSowing": 62
+      },
+      {
+        "date": "2024-12-11",
+        "ndvi": 0.748,
+        "daysAfterSowing": 63
+      },
+      {
+        "date": "2024-12-12",
+        "ndvi": 0.847,
+        "daysAfterSowing": 64
+      },
+      {
+        "date": "2024-12-13",
+        "ndvi": 0.817,
+        "daysAfterSowing": 65
+      },
+      {
+        "date": "2024-12-14",
+        "ndvi": 0.807,
+        "daysAfterSowing": 66
+      },
+      {
+        "date": "2024-12-15",
+        "ndvi": 0.849,
+        "daysAfterSowing": 67
+      },
+      {
+        "date": "2024-12-16",
+        "ndvi": 0.771,
+        "daysAfterSowing": 68
+      },
+      {
+        "date": "2024-12-17",
+        "ndvi": 0.861,
+        "daysAfterSowing": 69
+      },
+      {
+        "date": "2024-12-18",
+        "ndvi": 0.875,
+        "daysAfterSowing": 70
+      },
+      {
+        "date": "2024-12-19",
+        "ndvi": 0.837,
+        "daysAfterSowing": 71
+      },
+      {
+        "date": "2024-12-20",
+        "ndvi": 0.87,
+        "daysAfterSowing": 72
+      },
+      {
+        "date": "2024-12-21",
+        "ndvi": 0.801,
+        "daysAfterSowing": 73
+      },
+      {
+        "date": "2024-12-22",
+        "ndvi": 0.771,
+        "daysAfterSowing": 74
+      },
+      {
+        "date": "2024-12-23",
+        "ndvi": 0.787,
+        "daysAfterSowing": 75
+      },
+      {
+        "date": "2024-12-24",
+        "ndvi": 0.812,
+        "daysAfterSowing": 76
+      },
+      {
+        "date": "2024-12-25",
+        "ndvi": 0.77,
+        "daysAfterSowing": 77
+      },
+      {
+        "date": "2024-12-26",
+        "ndvi": 0.813,
+        "daysAfterSowing": 78
+      },
+      {
+        "date": "2024-12-27",
+        "ndvi": 0.774,
+        "daysAfterSowing": 79
+      },
+      {
+        "date": "2024-12-28",
+        "ndvi": 0.811,
+        "daysAfterSowing": 80
+      },
+      {
+        "date": "2024-12-29",
+        "ndvi": 0.82,
+        "daysAfterSowing": 81
+      },
+      {
+        "date": "2024-12-30",
+        "ndvi": 0.765,
+        "daysAfterSowing": 82
+      },
+      {
+        "date": "2024-12-31",
+        "ndvi": 0.75,
+        "daysAfterSowing": 83
+      },
+      {
+        "date": "2025-01-01",
+        "ndvi": 0.791,
+        "daysAfterSowing": 84
+      },
+      {
+        "date": "2025-01-02",
+        "ndvi": 0.782,
+        "daysAfterSowing": 85
+      },
+      {
+        "date": "2025-01-03",
+        "ndvi": 0.78,
+        "daysAfterSowing": 86
+      },
+      {
+        "date": "2025-01-04",
+        "ndvi": 0.738,
+        "daysAfterSowing": 87
+      },
+      {
+        "date": "2025-01-05",
+        "ndvi": 0.725,
+        "daysAfterSowing": 88
+      },
+      {
+        "date": "2025-01-06",
+        "ndvi": 0.684,
+        "daysAfterSowing": 89
+      }
+    ]
+  },
+  {
+    "fieldId": "2",
+    "data": [
+      {
+        "date": "2024-10-12",
+        "ndvi": 0.279,
+        "daysAfterSowing": 0
+      },
+      {
+        "date": "2024-10-13",
+        "ndvi": 0.286,
+        "daysAfterSowing": 1
+      },
+      {
+        "date": "2024-10-14",
+        "ndvi": 0.259,
+        "daysAfterSowing": 2
+      },
+      {
+        "date": "2024-10-15",
+        "ndvi": 0.268,
+        "daysAfterSowing": 3
+      },
+      {
+        "date": "2024-10-16",
+        "ndvi": 0.321,
+        "daysAfterSowing": 4
+      },
+      {
+        "date": "2024-10-17",
+        "ndvi": 0.32,
+        "daysAfterSowing": 5
+      },
+      {
+        "date": "2024-10-18",
+        "ndvi": 0.292,
+        "daysAfterSowing": 6
+      },
+      {
+        "date": "2024-10-19",
+        "ndvi": 0.26,
+        "daysAfterSowing": 7
+      },
+      {
+        "date": "2024-10-20",
+        "ndvi": 0.322,
+        "daysAfterSowing": 8
+      },
+      {
+        "date": "2024-10-21",
+        "ndvi": 0.352,
+        "daysAfterSowing": 9
+      },
+      {
+        "date": "2024-10-22",
+        "ndvi": 0.308,
+        "daysAfterSowing": 10
+      },
+      {
+        "date": "2024-10-23",
+        "ndvi": 0.31,
+        "daysAfterSowing": 11
+      },
+      {
+        "date": "2024-10-24",
+        "ndvi": 0.358,
+        "daysAfterSowing": 12
+      },
+      {
+        "date": "2024-10-25",
+        "ndvi": 0.341,
+        "daysAfterSowing": 13
+      },
+      {
+        "date": "2024-10-26",
+        "ndvi": 0.322,
+        "daysAfterSowing": 14
+      },
+      {
+        "date": "2024-10-27",
+        "ndvi": 0.316,
+        "daysAfterSowing": 15
+      },
+      {
+        "date": "2024-10-28",
+        "ndvi": 0.376,
+        "daysAfterSowing": 16
+      },
+      {
+        "date": "2024-10-29",
+        "ndvi": 0.29,
+        "daysAfterSowing": 17
+      },
+      {
+        "date": "2024-10-30",
+        "ndvi": 0.348,
+        "daysAfterSowing": 18
+      },
+      {
+        "date": "2024-10-31",
+        "ndvi": 0.36,
+        "daysAfterSowing": 19
+      },
+      {
+        "date": "2024-11-01",
+        "ndvi": 0.377,
+        "daysAfterSowing": 20
+      },
+      {
+        "date": "2024-11-02",
+        "ndvi": 0.318,
+        "daysAfterSowing": 21
+      },
+      {
+        "date": "2024-11-03",
+        "ndvi": 0.359,
+        "daysAfterSowing": 22
+      },
+      {
+        "date": "2024-11-04",
+        "ndvi": 0.311,
+        "daysAfterSowing": 23
+      },
+      {
+        "date": "2024-11-05",
+        "ndvi": 0.331,
+        "daysAfterSowing": 24
+      },
+      {
+        "date": "2024-11-06",
+        "ndvi": 0.339,
+        "daysAfterSowing": 25
+      },
+      {
+        "date": "2024-11-07",
+        "ndvi": 0.377,
+        "daysAfterSowing": 26
+      },
+      {
+        "date": "2024-11-08",
+        "ndvi": 0.389,
+        "daysAfterSowing": 27
+      },
+      {
+        "date": "2024-11-09",
+        "ndvi": 0.371,
+        "daysAfterSowing": 28
+      },
+      {
+        "date": "2024-11-10",
+        "ndvi": 0.352,
+        "daysAfterSowing": 29
+      },
+      {
+        "date": "2024-11-11",
+        "ndvi": 0.433,
+        "daysAfterSowing": 30
+      },
+      {
+        "date": "2024-11-12",
+        "ndvi": 0.403,
+        "daysAfterSowing": 31
+      },
+      {
+        "date": "2024-11-13",
+        "ndvi": 0.44,
+        "daysAfterSowing": 32
+      },
+      {
+        "date": "2024-11-14",
+        "ndvi": 0.432,
+        "daysAfterSowing": 33
+      },
+      {
+        "date": "2024-11-15",
+        "ndvi": 0.416,
+        "daysAfterSowing": 34
+      },
+      {
+        "date": "2024-11-16",
+        "ndvi": 0.464,
+        "daysAfterSowing": 35
+      },
+      {
+        "date": "2024-11-17",
+        "ndvi": 0.442,
+        "daysAfterSowing": 36
+      },
+      {
+        "date": "2024-11-18",
+        "ndvi": 0.441,
+        "daysAfterSowing": 37
+      },
+      {
+        "date": "2024-11-19",
+        "ndvi": 0.449,
+        "daysAfterSowing": 38
+      },
+      {
+        "date": "2024-11-20",
+        "ndvi": 0.483,
+        "daysAfterSowing": 39
+      },
+      {
+        "date": "2024-11-21",
+        "ndvi": 0.501,
+        "daysAfterSowing": 40
+      },
+      {
+        "date": "2024-11-22",
+        "ndvi": 0.48,
+        "daysAfterSowing": 41
+      },
+      {
+        "date": "2024-11-23",
+        "ndvi": 0.549,
+        "daysAfterSowing": 42
+      },
+      {
+        "date": "2024-11-24",
+        "ndvi": 0.584,
+        "daysAfterSowing": 43
+      },
+      {
+        "date": "2024-11-25",
+        "ndvi": 0.576,
+        "daysAfterSowing": 44
+      },
+      {
+        "date": "2024-11-26",
+        "ndvi": 0.619,
+        "daysAfterSowing": 45
+      },
+      {
+        "date": "2024-11-27",
+        "ndvi": 0.63,
+        "daysAfterSowing": 46
+      },
+      {
+        "date": "2024-11-28",
+        "ndvi": 0.662,
+        "daysAfterSowing": 47
+      },
+      {
+        "date": "2024-11-29",
+        "ndvi": 0.68,
+        "daysAfterSowing": 48
+      },
+      {
+        "date": "2024-11-30",
+        "ndvi": 0.668,
+        "daysAfterSowing": 49
+      },
+      {
+        "date": "2024-12-01",
+        "ndvi": 0.664,
+        "daysAfterSowing": 50
+      },
+      {
+        "date": "2024-12-02",
+        "ndvi": 0.69,
+        "daysAfterSowing": 51
+      },
+      {
+        "date": "2024-12-03",
+        "ndvi": 0.69,
+        "daysAfterSowing": 52
+      },
+      {
+        "date": "2024-12-04",
+        "ndvi": 0.665,
+        "daysAfterSowing": 53
+      },
+      {
+        "date": "2024-12-05",
+        "ndvi": 0.737,
+        "daysAfterSowing": 54
+      },
+      {
+        "date": "2024-12-06",
+        "ndvi": 0.697,
+        "daysAfterSowing": 55
+      },
+      {
+        "date": "2024-12-07",
+        "ndvi": 0.773,
+        "daysAfterSowing": 56
+      },
+      {
+        "date": "2024-12-08",
+        "ndvi": 0.758,
+        "daysAfterSowing": 57
+      },
+      {
+        "date": "2024-12-09",
+        "ndvi": 0.8,
+        "daysAfterSowing": 58
+      },
+      {
+        "date": "2024-12-10",
+        "ndvi": 0.786,
+        "daysAfterSowing": 59
+      },
+      {
+        "date": "2024-12-11",
+        "ndvi": 0.747,
+        "daysAfterSowing": 60
+      },
+      {
+        "date": "2024-12-12",
+        "ndvi": 0.796,
+        "daysAfterSowing": 61
+      },
+      {
+        "date": "2024-12-13",
+        "ndvi": 0.822,
+        "daysAfterSowing": 62
+      },
+      {
+        "date": "2024-12-14",
+        "ndvi": 0.822,
+        "daysAfterSowing": 63
+      },
+      {
+        "date": "2024-12-15",
+        "ndvi": 0.8,
+        "daysAfterSowing": 64
+      },
+      {
+        "date": "2024-12-16",
+        "ndvi": 0.864,
+        "daysAfterSowing": 65
+      },
+      {
+        "date": "2024-12-17",
+        "ndvi": 0.81,
+        "daysAfterSowing": 66
+      },
+      {
+        "date": "2024-12-18",
+        "ndvi": 0.836,
+        "daysAfterSowing": 67
+      },
+      {
+        "date": "2024-12-19",
+        "ndvi": 0.852,
+        "daysAfterSowing": 68
+      },
+      {
+        "date": "2024-12-20",
+        "ndvi": 0.86,
+        "daysAfterSowing": 69
+      },
+      {
+        "date": "2024-12-21",
+        "ndvi": 0.909,
+        "daysAfterSowing": 70
+      },
+      {
+        "date": "2024-12-22",
+        "ndvi": 0.891,
+        "daysAfterSowing": 71
+      },
+      {
+        "date": "2024-12-23",
+        "ndvi": 0.888,
+        "daysAfterSowing": 72
+      },
+      {
+        "date": "2024-12-24",
+        "ndvi": 0.876,
+        "daysAfterSowing": 73
+      },
+      {
+        "date": "2024-12-25",
+        "ndvi": 0.86,
+        "daysAfterSowing": 74
+      },
+      {
+        "date": "2024-12-26",
+        "ndvi": 0.887,
+        "daysAfterSowing": 75
+      },
+      {
+        "date": "2024-12-27",
+        "ndvi": 0.844,
+        "daysAfterSowing": 76
+      },
+      {
+        "date": "2024-12-28",
+        "ndvi": 0.84,
+        "daysAfterSowing": 77
+      },
+      {
+        "date": "2024-12-29",
+        "ndvi": 0.838,
+        "daysAfterSowing": 78
+      },
+      {
+        "date": "2024-12-30",
+        "ndvi": 0.818,
+        "daysAfterSowing": 79
+      },
+      {
+        "date": "2024-12-31",
+        "ndvi": 0.852,
+        "daysAfterSowing": 80
+      },
+      {
+        "date": "2025-01-01",
+        "ndvi": 0.837,
+        "daysAfterSowing": 81
+      },
+      {
+        "date": "2025-01-02",
+        "ndvi": 0.849,
+        "daysAfterSowing": 82
+      },
+      {
+        "date": "2025-01-03",
+        "ndvi": 0.825,
+        "daysAfterSowing": 83
+      },
+      {
+        "date": "2025-01-04",
+        "ndvi": 0.824,
+        "daysAfterSowing": 84
+      },
+      {
+        "date": "2025-01-05",
+        "ndvi": 0.809,
+        "daysAfterSowing": 85
+      },
+      {
+        "date": "2025-01-06",
+        "ndvi": 0.803,
+        "daysAfterSowing": 86
+      },
+      {
+        "date": "2025-01-07",
+        "ndvi": 0.74,
+        "daysAfterSowing": 87
+      },
+      {
+        "date": "2025-01-08",
+        "ndvi": 0.724,
+        "daysAfterSowing": 88
+      },
+      {
+        "date": "2025-01-09",
+        "ndvi": 0.746,
+        "daysAfterSowing": 89
+      }
+    ]
+  },
+  {
+    "fieldId": "3",
+    "data": [
+      {
+        "date": "2024-10-15",
+        "ndvi": 0.196,
+        "daysAfterSowing": 0
+      },
+      {
+        "date": "2024-10-16",
+        "ndvi": 0.187,
+        "daysAfterSowing": 1
+      },
+      {
+        "date": "2024-10-17",
+        "ndvi": 0.219,
+        "daysAfterSowing": 2
+      },
+      {
+        "date": "2024-10-18",
+        "ndvi": 0.185,
+        "daysAfterSowing": 3
+      },
+      {
+        "date": "2024-10-19",
+        "ndvi": 0.259,
+        "daysAfterSowing": 4
+      },
+      {
+        "date": "2024-10-20",
+        "ndvi": 0.279,
+        "daysAfterSowing": 5
+      },
+      {
+        "date": "2024-10-21",
+        "ndvi": 0.255,
+        "daysAfterSowing": 6
+      },
+      {
+        "date": "2024-10-22",
+        "ndvi": 0.218,
+        "daysAfterSowing": 7
+      },
+      {
+        "date": "2024-10-23",
+        "ndvi": 0.287,
+        "daysAfterSowing": 8
+      },
+      {
+        "date": "2024-10-24",
+        "ndvi": 0.222,
+        "daysAfterSowing": 9
+      },
+      {
+        "date": "2024-10-25",
+        "ndvi": 0.286,
+        "daysAfterSowing": 10
+      },
+      {
+        "date": "2024-10-26",
+        "ndvi": 0.235,
+        "daysAfterSowing": 11
+      },
+      {
+        "date": "2024-10-27",
+        "ndvi": 0.318,
+        "daysAfterSowing": 12
+      },
+      {
+        "date": "2024-10-28",
+        "ndvi": 0.259,
+        "daysAfterSowing": 13
+      },
+      {
+        "date": "2024-10-29",
+        "ndvi": 0.281,
+        "daysAfterSowing": 14
+      },
+      {
+        "date": "2024-10-30",
+        "ndvi": 0.241,
+        "daysAfterSowing": 15
+      },
+      {
+        "date": "2024-10-31",
+        "ndvi": 0.235,
+        "daysAfterSowing": 16
+      },
+      {
+        "date": "2024-11-01",
+        "ndvi": 0.236,
+        "daysAfterSowing": 17
+      },
+      {
+        "date": "2024-11-02",
+        "ndvi": 0.244,
+        "daysAfterSowing": 18
+      },
+      {
+        "date": "2024-11-03",
+        "ndvi": 0.333,
+        "daysAfterSowing": 19
+      },
+      {
+        "date": "2024-11-04",
+        "ndvi": 0.324,
+        "daysAfterSowing": 20
+      },
+      {
+        "date": "2024-11-05",
+        "ndvi": 0.296,
+        "daysAfterSowing": 21
+      },
+      {
+        "date": "2024-11-06",
+        "ndvi": 0.327,
+        "daysAfterSowing": 22
+      },
+      {
+        "date": "2024-11-07",
+        "ndvi": 0.299,
+        "daysAfterSowing": 23
+      },
+      {
+        "date": "2024-11-08",
+        "ndvi": 0.275,
+        "daysAfterSowing": 24
+      },
+      {
+        "date": "2024-11-09",
+        "ndvi": 0.343,
+        "daysAfterSowing": 25
+      },
+      {
+        "date": "2024-11-10",
+        "ndvi": 0.308,
+        "daysAfterSowing": 26
+      },
+      {
+        "date": "2024-11-11",
+        "ndvi": 0.32,
+        "daysAfterSowing": 27
+      },
+      {
+        "date": "2024-11-12",
+        "ndvi": 0.292,
+        "daysAfterSowing": 28
+      },
+      {
+        "date": "2024-11-13",
+        "ndvi": 0.291,
+        "daysAfterSowing": 29
+      },
+      {
+        "date": "2024-11-14",
+        "ndvi": 0.273,
+        "daysAfterSowing": 30
+      },
+      {
+        "date": "2024-11-15",
+        "ndvi": 0.334,
+        "daysAfterSowing": 31
+      },
+      {
+        "date": "2024-11-16",
+        "ndvi": 0.318,
+        "daysAfterSowing": 32
+      },
+      {
+        "date": "2024-11-17",
+        "ndvi": 0.35,
+        "daysAfterSowing": 33
+      },
+      {
+        "date": "2024-11-18",
+        "ndvi": 0.385,
+        "daysAfterSowing": 34
+      },
+      {
+        "date": "2024-11-19",
+        "ndvi": 0.336,
+        "daysAfterSowing": 35
+      },
+      {
+        "date": "2024-11-20",
+        "ndvi": 0.332,
+        "daysAfterSowing": 36
+      },
+      {
+        "date": "2024-11-21",
+        "ndvi": 0.366,
+        "daysAfterSowing": 37
+      },
+      {
+        "date": "2024-11-22",
+        "ndvi": 0.328,
+        "daysAfterSowing": 38
+      },
+      {
+        "date": "2024-11-23",
+        "ndvi": 0.379,
+        "daysAfterSowing": 39
+      },
+      {
+        "date": "2024-11-24",
+        "ndvi": 0.401,
+        "daysAfterSowing": 40
+      },
+      {
+        "date": "2024-11-25",
+        "ndvi": 0.405,
+        "daysAfterSowing": 41
+      },
+      {
+        "date": "2024-11-26",
+        "ndvi": 0.371,
+        "daysAfterSowing": 42
+      },
+      {
+        "date": "2024-11-27",
+        "ndvi": 0.385,
+        "daysAfterSowing": 43
+      },
+      {
+        "date": "2024-11-28",
+        "ndvi": 0.42,
+        "daysAfterSowing": 44
+      },
+      {
+        "date": "2024-11-29",
+        "ndvi": 0.458,
+        "daysAfterSowing": 45
+      },
+      {
+        "date": "2024-11-30",
+        "ndvi": 0.504,
+        "daysAfterSowing": 46
+      },
+      {
+        "date": "2024-12-01",
+        "ndvi": 0.461,
+        "daysAfterSowing": 47
+      },
+      {
+        "date": "2024-12-02",
+        "ndvi": 0.472,
+        "daysAfterSowing": 48
+      },
+      {
+        "date": "2024-12-03",
+        "ndvi": 0.543,
+        "daysAfterSowing": 49
+      },
+      {
+        "date": "2024-12-04",
+        "ndvi": 0.499,
+        "daysAfterSowing": 50
+      },
+      {
+        "date": "2024-12-05",
+        "ndvi": 0.547,
+        "daysAfterSowing": 51
+      },
+      {
+        "date": "2024-12-06",
+        "ndvi": 0.568,
+        "daysAfterSowing": 52
+      },
+      {
+        "date": "2024-12-07",
+        "ndvi": 0.545,
+        "daysAfterSowing": 53
+      },
+      {
+        "date": "2024-12-08",
+        "ndvi": 0.545,
+        "daysAfterSowing": 54
+      },
+      {
+        "date": "2024-12-09",
+        "ndvi": 0.618,
+        "daysAfterSowing": 55
+      },
+      {
+        "date": "2024-12-10",
+        "ndvi": 0.645,
+        "daysAfterSowing": 56
+      },
+      {
+        "date": "2024-12-11",
+        "ndvi": 0.603,
+        "daysAfterSowing": 57
+      },
+      {
+        "date": "2024-12-12",
+        "ndvi": 0.636,
+        "daysAfterSowing": 58
+      },
+      {
+        "date": "2024-12-13",
+        "ndvi": 0.708,
+        "daysAfterSowing": 59
+      },
+      {
+        "date": "2024-12-14",
+        "ndvi": 0.681,
+        "daysAfterSowing": 60
+      },
+      {
+        "date": "2024-12-15",
+        "ndvi": 0.718,
+        "daysAfterSowing": 61
+      },
+      {
+        "date": "2024-12-16",
+        "ndvi": 0.745,
+        "daysAfterSowing": 62
+      },
+      {
+        "date": "2024-12-17",
+        "ndvi": 0.704,
+        "daysAfterSowing": 63
+      },
+      {
+        "date": "2024-12-18",
+        "ndvi": 0.777,
+        "daysAfterSowing": 64
+      },
+      {
+        "date": "2024-12-19",
+        "ndvi": 0.72,
+        "daysAfterSowing": 65
+      },
+      {
+        "date": "2024-12-20",
+        "ndvi": 0.752,
+        "daysAfterSowing": 66
+      },
+      {
+        "date": "2024-12-21",
+        "ndvi": 0.788,
+        "daysAfterSowing": 67
+      },
+      {
+        "date": "2024-12-22",
+        "ndvi": 0.778,
+        "daysAfterSowing": 68
+      },
+      {
+        "date": "2024-12-23",
+        "ndvi": 0.784,
+        "daysAfterSowing": 69
+      },
+      {
+        "date": "2024-12-24",
+        "ndvi": 0.8,
+        "daysAfterSowing": 70
+      },
+      {
+        "date": "2024-12-25",
+        "ndvi": 0.786,
+        "daysAfterSowing": 71
+      },
+      {
+        "date": "2024-12-26",
+        "ndvi": 0.773,
+        "daysAfterSowing": 72
+      },
+      {
+        "date": "2024-12-27",
+        "ndvi": 0.78,
+        "daysAfterSowing": 73
+      },
+      {
+        "date": "2024-12-28",
+        "ndvi": 0.813,
+        "daysAfterSowing": 74
+      },
+      {
+        "date": "2024-12-29",
+        "ndvi": 0.783,
+        "daysAfterSowing": 75
+      },
+      {
+        "date": "2024-12-30",
+        "ndvi": 0.792,
+        "daysAfterSowing": 76
+      },
+      {
+        "date": "2024-12-31",
+        "ndvi": 0.817,
+        "daysAfterSowing": 77
+      },
+      {
+        "date": "2025-01-01",
+        "ndvi": 0.81,
+        "daysAfterSowing": 78
+      },
+      {
+        "date": "2025-01-02",
+        "ndvi": 0.77,
+        "daysAfterSowing": 79
+      },
+      {
+        "date": "2025-01-03",
+        "ndvi": 0.772,
+        "daysAfterSowing": 80
+      },
+      {
+        "date": "2025-01-04",
+        "ndvi": 0.741,
+        "daysAfterSowing": 81
+      },
+      {
+        "date": "2025-01-05",
+        "ndvi": 0.783,
+        "daysAfterSowing": 82
+      },
+      {
+        "date": "2025-01-06",
+        "ndvi": 0.757,
+        "daysAfterSowing": 83
+      },
+      {
+        "date": "2025-01-07",
+        "ndvi": 0.727,
+        "daysAfterSowing": 84
+      },
+      {
+        "date": "2025-01-08",
+        "ndvi": 0.752,
+        "daysAfterSowing": 85
+      },
+      {
+        "date": "2025-01-09",
+        "ndvi": 0.77,
+        "daysAfterSowing": 86
+      },
+      {
+        "date": "2025-01-10",
+        "ndvi": 0.688,
+        "daysAfterSowing": 87
+      },
+      {
+        "date": "2025-01-11",
+        "ndvi": 0.747,
+        "daysAfterSowing": 88
+      },
+      {
+        "date": "2025-01-12",
+        "ndvi": 0.735,
+        "daysAfterSowing": 89
+      }
+    ]
+  },
+  {
+    "fieldId": "4",
+    "data": [
+      {
+        "date": "2024-10-18",
+        "ndvi": 0.238,
+        "daysAfterSowing": 0
+      },
+      {
+        "date": "2024-10-19",
+        "ndvi": 0.193,
+        "daysAfterSowing": 1
+      },
+      {
+        "date": "2024-10-20",
+        "ndvi": 0.254,
+        "daysAfterSowing": 2
+      },
+      {
+        "date": "2024-10-21",
+        "ndvi": 0.222,
+        "daysAfterSowing": 3
+      },
+      {
+        "date": "2024-10-22",
+        "ndvi": 0.178,
+        "daysAfterSowing": 4
+      },
+      {
+        "date": "2024-10-23",
+        "ndvi": 0.224,
+        "daysAfterSowing": 5
+      },
+      {
+        "date": "2024-10-24",
+        "ndvi": 0.277,
+        "daysAfterSowing": 6
+      },
+      {
+        "date": "2024-10-25",
+        "ndvi": 0.23,
+        "daysAfterSowing": 7
+      },
+      {
+        "date": "2024-10-26",
+        "ndvi": 0.253,
+        "daysAfterSowing": 8
+      },
+      {
+        "date": "2024-10-27",
+        "ndvi": 0.202,
+        "daysAfterSowing": 9
+      },
+      {
+        "date": "2024-10-28",
+        "ndvi": 0.209,
+        "daysAfterSowing": 10
+      },
+      {
+        "date": "2024-10-29",
+        "ndvi": 0.25,
+        "daysAfterSowing": 11
+      },
+      {
+        "date": "2024-10-30",
+        "ndvi": 0.24,
+        "daysAfterSowing": 12
+      },
+      {
+        "date": "2024-10-31",
+        "ndvi": 0.254,
+        "daysAfterSowing": 13
+      },
+      {
+        "date": "2024-11-01",
+        "ndvi": 0.287,
+        "daysAfterSowing": 14
+      },
+      {
+        "date": "2024-11-02",
+        "ndvi": 0.303,
+        "daysAfterSowing": 15
+      },
+      {
+        "date": "2024-11-03",
+        "ndvi": 0.271,
+        "daysAfterSowing": 16
+      },
+      {
+        "date": "2024-11-04",
+        "ndvi": 0.246,
+        "daysAfterSowing": 17
+      },
+      {
+        "date": "2024-11-05",
+        "ndvi": 0.34,
+        "daysAfterSowing": 18
+      },
+      {
+        "date": "2024-11-06",
+        "ndvi": 0.264,
+        "daysAfterSowing": 19
+      },
+      {
+        "date": "2024-11-07",
+        "ndvi": 0.341,
+        "daysAfterSowing": 20
+      },
+      {
+        "date": "2024-11-08",
+        "ndvi": 0.275,
+        "daysAfterSowing": 21
+      },
+      {
+        "date": "2024-11-09",
+        "ndvi": 0.286,
+        "daysAfterSowing": 22
+      },
+      {
+        "date": "2024-11-10",
+        "ndvi": 0.278,
+        "daysAfterSowing": 23
+      },
+      {
+        "date": "2024-11-11",
+        "ndvi": 0.355,
+        "daysAfterSowing": 24
+      },
+      {
+        "date": "2024-11-12",
+        "ndvi": 0.376,
+        "daysAfterSowing": 25
+      },
+      {
+        "date": "2024-11-13",
+        "ndvi": 0.364,
+        "daysAfterSowing": 26
+      },
+      {
+        "date": "2024-11-14",
+        "ndvi": 0.359,
+        "daysAfterSowing": 27
+      },
+      {
+        "date": "2024-11-15",
+        "ndvi": 0.331,
+        "daysAfterSowing": 28
+      },
+      {
+        "date": "2024-11-16",
+        "ndvi": 0.351,
+        "daysAfterSowing": 29
+      },
+      {
+        "date": "2024-11-17",
+        "ndvi": 0.4,
+        "daysAfterSowing": 30
+      },
+      {
+        "date": "2024-11-18",
+        "ndvi": 0.37,
+        "daysAfterSowing": 31
+      },
+      {
+        "date": "2024-11-19",
+        "ndvi": 0.383,
+        "daysAfterSowing": 32
+      },
+      {
+        "date": "2024-11-20",
+        "ndvi": 0.412,
+        "daysAfterSowing": 33
+      },
+      {
+        "date": "2024-11-21",
+        "ndvi": 0.468,
+        "daysAfterSowing": 34
+      },
+      {
+        "date": "2024-11-22",
+        "ndvi": 0.493,
+        "daysAfterSowing": 35
+      },
+      {
+        "date": "2024-11-23",
+        "ndvi": 0.479,
+        "daysAfterSowing": 36
+      },
+      {
+        "date": "2024-11-24",
+        "ndvi": 0.537,
+        "daysAfterSowing": 37
+      },
+      {
+        "date": "2024-11-25",
+        "ndvi": 0.584,
+        "daysAfterSowing": 38
+      },
+      {
+        "date": "2024-11-26",
+        "ndvi": 0.577,
+        "daysAfterSowing": 39
+      },
+      {
+        "date": "2024-11-27",
+        "ndvi": 0.53,
+        "daysAfterSowing": 40
+      },
+      {
+        "date": "2024-11-28",
+        "ndvi": 0.547,
+        "daysAfterSowing": 41
+      },
+      {
+        "date": "2024-11-29",
+        "ndvi": 0.579,
+        "daysAfterSowing": 42
+      },
+      {
+        "date": "2024-11-30",
+        "ndvi": 0.623,
+        "daysAfterSowing": 43
+      },
+      {
+        "date": "2024-12-01",
+        "ndvi": 0.603,
+        "daysAfterSowing": 44
+      },
+      {
+        "date": "2024-12-02",
+        "ndvi": 0.611,
+        "daysAfterSowing": 45
+      },
+      {
+        "date": "2024-12-03",
+        "ndvi": 0.696,
+        "daysAfterSowing": 46
+      },
+      {
+        "date": "2024-12-04",
+        "ndvi": 0.657,
+        "daysAfterSowing": 47
+      },
+      {
+        "date": "2024-12-05",
+        "ndvi": 0.644,
+        "daysAfterSowing": 48
+      },
+      {
+        "date": "2024-12-06",
+        "ndvi": 0.654,
+        "daysAfterSowing": 49
+      },
+      {
+        "date": "2024-12-07",
+        "ndvi": 0.693,
+        "daysAfterSowing": 50
+      },
+      {
+        "date": "2024-12-08",
+        "ndvi": 0.673,
+        "daysAfterSowing": 51
+      },
+      {
+        "date": "2024-12-09",
+        "ndvi": 0.708,
+        "daysAfterSowing": 52
+      },
+      {
+        "date": "2024-12-10",
+        "ndvi": 0.682,
+        "daysAfterSowing": 53
+      },
+      {
+        "date": "2024-12-11",
+        "ndvi": 0.72,
+        "daysAfterSowing": 54
+      },
+      {
+        "date": "2024-12-12",
+        "ndvi": 0.76,
+        "daysAfterSowing": 55
+      },
+      {
+        "date": "2024-12-13",
+        "ndvi": 0.781,
+        "daysAfterSowing": 56
+      },
+      {
+        "date": "2024-12-14",
+        "ndvi": 0.798,
+        "daysAfterSowing": 57
+      },
+      {
+        "date": "2024-12-15",
+        "ndvi": 0.785,
+        "daysAfterSowing": 58
+      },
+      {
+        "date": "2024-12-16",
+        "ndvi": 0.734,
+        "daysAfterSowing": 59
+      },
+      {
+        "date": "2024-12-17",
+        "ndvi": 0.816,
+        "daysAfterSowing": 60
+      },
+      {
+        "date": "2024-12-18",
+        "ndvi": 0.762,
+        "daysAfterSowing": 61
+      },
+      {
+        "date": "2024-12-19",
+        "ndvi": 0.831,
+        "daysAfterSowing": 62
+      },
+      {
+        "date": "2024-12-20",
+        "ndvi": 0.783,
+        "daysAfterSowing": 63
+      },
+      {
+        "date": "2024-12-21",
+        "ndvi": 0.782,
+        "daysAfterSowing": 64
+      },
+      {
+        "date": "2024-12-22",
+        "ndvi": 0.771,
+        "daysAfterSowing": 65
+      },
+      {
+        "date": "2024-12-23",
+        "ndvi": 0.826,
+        "daysAfterSowing": 66
+      },
+      {
+        "date": "2024-12-24",
+        "ndvi": 0.864,
+        "daysAfterSowing": 67
+      },
+      {
+        "date": "2024-12-25",
+        "ndvi": 0.842,
+        "daysAfterSowing": 68
+      },
+      {
+        "date": "2024-12-26",
+        "ndvi": 0.826,
+        "daysAfterSowing": 69
+      },
+      {
+        "date": "2024-12-27",
+        "ndvi": 0.824,
+        "daysAfterSowing": 70
+      },
+      {
+        "date": "2024-12-28",
+        "ndvi": 0.789,
+        "daysAfterSowing": 71
+      },
+      {
+        "date": "2024-12-29",
+        "ndvi": 0.867,
+        "daysAfterSowing": 72
+      },
+      {
+        "date": "2024-12-30",
+        "ndvi": 0.856,
+        "daysAfterSowing": 73
+      },
+      {
+        "date": "2024-12-31",
+        "ndvi": 0.808,
+        "daysAfterSowing": 74
+      },
+      {
+        "date": "2025-01-01",
+        "ndvi": 0.812,
+        "daysAfterSowing": 75
+      },
+      {
+        "date": "2025-01-02",
+        "ndvi": 0.768,
+        "daysAfterSowing": 76
+      },
+      {
+        "date": "2025-01-03",
+        "ndvi": 0.82,
+        "daysAfterSowing": 77
+      },
+      {
+        "date": "2025-01-04",
+        "ndvi": 0.803,
+        "daysAfterSowing": 78
+      },
+      {
+        "date": "2025-01-05",
+        "ndvi": 0.834,
+        "daysAfterSowing": 79
+      },
+      {
+        "date": "2025-01-06",
+        "ndvi": 0.795,
+        "daysAfterSowing": 80
+      },
+      {
+        "date": "2025-01-07",
+        "ndvi": 0.765,
+        "daysAfterSowing": 81
+      },
+      {
+        "date": "2025-01-08",
+        "ndvi": 0.738,
+        "daysAfterSowing": 82
+      },
+      {
+        "date": "2025-01-09",
+        "ndvi": 0.748,
+        "daysAfterSowing": 83
+      },
+      {
+        "date": "2025-01-10",
+        "ndvi": 0.745,
+        "daysAfterSowing": 84
+      },
+      {
+        "date": "2025-01-11",
+        "ndvi": 0.783,
+        "daysAfterSowing": 85
+      },
+      {
+        "date": "2025-01-12",
+        "ndvi": 0.723,
+        "daysAfterSowing": 86
+      },
+      {
+        "date": "2025-01-13",
+        "ndvi": 0.716,
+        "daysAfterSowing": 87
+      },
+      {
+        "date": "2025-01-14",
+        "ndvi": 0.76,
+        "daysAfterSowing": 88
+      },
+      {
+        "date": "2025-01-15",
+        "ndvi": 0.739,
+        "daysAfterSowing": 89
+      }
+    ]
+  },
+  {
+    "fieldId": "5",
+    "data": [
+      {
+        "date": "2024-10-21",
+        "ndvi": 0.236,
+        "daysAfterSowing": 0
+      },
+      {
+        "date": "2024-10-22",
+        "ndvi": 0.282,
+        "daysAfterSowing": 1
+      },
+      {
+        "date": "2024-10-23",
+        "ndvi": 0.241,
+        "daysAfterSowing": 2
+      },
+      {
+        "date": "2024-10-24",
+        "ndvi": 0.273,
+        "daysAfterSowing": 3
+      },
+      {
+        "date": "2024-10-25",
+        "ndvi": 0.309,
+        "daysAfterSowing": 4
+      },
+      {
+        "date": "2024-10-26",
+        "ndvi": 0.28,
+        "daysAfterSowing": 5
+      },
+      {
+        "date": "2024-10-27",
+        "ndvi": 0.252,
+        "daysAfterSowing": 6
+      },
+      {
+        "date": "2024-10-28",
+        "ndvi": 0.275,
+        "daysAfterSowing": 7
+      },
+      {
+        "date": "2024-10-29",
+        "ndvi": 0.249,
+        "daysAfterSowing": 8
+      },
+      {
+        "date": "2024-10-30",
+        "ndvi": 0.352,
+        "daysAfterSowing": 9
+      },
+      {
+        "date": "2024-10-31",
+        "ndvi": 0.297,
+        "daysAfterSowing": 10
+      },
+      {
+        "date": "2024-11-01",
+        "ndvi": 0.276,
+        "daysAfterSowing": 11
+      },
+      {
+        "date": "2024-11-02",
+        "ndvi": 0.324,
+        "daysAfterSowing": 12
+      },
+      {
+        "date": "2024-11-03",
+        "ndvi": 0.324,
+        "daysAfterSowing": 13
+      },
+      {
+        "date": "2024-11-04",
+        "ndvi": 0.303,
+        "daysAfterSowing": 14
+      },
+      {
+        "date": "2024-11-05",
+        "ndvi": 0.369,
+        "daysAfterSowing": 15
+      },
+      {
+        "date": "2024-11-06",
+        "ndvi": 0.309,
+        "daysAfterSowing": 16
+      },
+      {
+        "date": "2024-11-07",
+        "ndvi": 0.343,
+        "daysAfterSowing": 17
+      },
+      {
+        "date": "2024-11-08",
+        "ndvi": 0.3,
+        "daysAfterSowing": 18
+      },
+      {
+        "date": "2024-11-09",
+        "ndvi": 0.371,
+        "daysAfterSowing": 19
+      },
+      {
+        "date": "2024-11-10",
+        "ndvi": 0.301,
+        "daysAfterSowing": 20
+      },
+      {
+        "date": "2024-11-11",
+        "ndvi": 0.361,
+        "daysAfterSowing": 21
+      },
+      {
+        "date": "2024-11-12",
+        "ndvi": 0.395,
+        "daysAfterSowing": 22
+      },
+      {
+        "date": "2024-11-13",
+        "ndvi": 0.378,
+        "daysAfterSowing": 23
+      },
+      {
+        "date": "2024-11-14",
+        "ndvi": 0.399,
+        "daysAfterSowing": 24
+      },
+      {
+        "date": "2024-11-15",
+        "ndvi": 0.347,
+        "daysAfterSowing": 25
+      },
+      {
+        "date": "2024-11-16",
+        "ndvi": 0.397,
+        "daysAfterSowing": 26
+      },
+      {
+        "date": "2024-11-17",
+        "ndvi": 0.4,
+        "daysAfterSowing": 27
+      },
+      {
+        "date": "2024-11-18",
+        "ndvi": 0.383,
+        "daysAfterSowing": 28
+      },
+      {
+        "date": "2024-11-19",
+        "ndvi": 0.353,
+        "daysAfterSowing": 29
+      },
+      {
+        "date": "2024-11-20",
+        "ndvi": 0.441,
+        "daysAfterSowing": 30
+      },
+      {
+        "date": "2024-11-21",
+        "ndvi": 0.362,
+        "daysAfterSowing": 31
+      },
+      {
+        "date": "2024-11-22",
+        "ndvi": 0.401,
+        "daysAfterSowing": 32
+      },
+      {
+        "date": "2024-11-23",
+        "ndvi": 0.404,
+        "daysAfterSowing": 33
+      },
+      {
+        "date": "2024-11-24",
+        "ndvi": 0.433,
+        "daysAfterSowing": 34
+      },
+      {
+        "date": "2024-11-25",
+        "ndvi": 0.404,
+        "daysAfterSowing": 35
+      },
+      {
+        "date": "2024-11-26",
+        "ndvi": 0.479,
+        "daysAfterSowing": 36
+      },
+      {
+        "date": "2024-11-27",
+        "ndvi": 0.447,
+        "daysAfterSowing": 37
+      },
+      {
+        "date": "2024-11-28",
+        "ndvi": 0.509,
+        "daysAfterSowing": 38
+      },
+      {
+        "date": "2024-11-29",
+        "ndvi": 0.497,
+        "daysAfterSowing": 39
+      },
+      {
+        "date": "2024-11-30",
+        "ndvi": 0.546,
+        "daysAfterSowing": 40
+      },
+      {
+        "date": "2024-12-01",
+        "ndvi": 0.522,
+        "daysAfterSowing": 41
+      },
+      {
+        "date": "2024-12-02",
+        "ndvi": 0.589,
+        "daysAfterSowing": 42
+      },
+      {
+        "date": "2024-12-03",
+        "ndvi": 0.522,
+        "daysAfterSowing": 43
+      },
+      {
+        "date": "2024-12-04",
+        "ndvi": 0.578,
+        "daysAfterSowing": 44
+      },
+      {
+        "date": "2024-12-05",
+        "ndvi": 0.609,
+        "daysAfterSowing": 45
+      },
+      {
+        "date": "2024-12-06",
+        "ndvi": 0.598,
+        "daysAfterSowing": 46
+      },
+      {
+        "date": "2024-12-07",
+        "ndvi": 0.575,
+        "daysAfterSowing": 47
+      },
+      {
+        "date": "2024-12-08",
+        "ndvi": 0.678,
+        "daysAfterSowing": 48
+      },
+      {
+        "date": "2024-12-09",
+        "ndvi": 0.677,
+        "daysAfterSowing": 49
+      },
+      {
+        "date": "2024-12-10",
+        "ndvi": 0.659,
+        "daysAfterSowing": 50
+      },
+      {
+        "date": "2024-12-11",
+        "ndvi": 0.672,
+        "daysAfterSowing": 51
+      },
+      {
+        "date": "2024-12-12",
+        "ndvi": 0.667,
+        "daysAfterSowing": 52
+      },
+      {
+        "date": "2024-12-13",
+        "ndvi": 0.708,
+        "daysAfterSowing": 53
+      },
+      {
+        "date": "2024-12-14",
+        "ndvi": 0.714,
+        "daysAfterSowing": 54
+      },
+      {
+        "date": "2024-12-15",
+        "ndvi": 0.691,
+        "daysAfterSowing": 55
+      },
+      {
+        "date": "2024-12-16",
+        "ndvi": 0.709,
+        "daysAfterSowing": 56
+      },
+      {
+        "date": "2024-12-17",
+        "ndvi": 0.786,
+        "daysAfterSowing": 57
+      },
+      {
+        "date": "2024-12-18",
+        "ndvi": 0.785,
+        "daysAfterSowing": 58
+      },
+      {
+        "date": "2024-12-19",
+        "ndvi": 0.816,
+        "daysAfterSowing": 59
+      },
+      {
+        "date": "2024-12-20",
+        "ndvi": 0.75,
+        "daysAfterSowing": 60
+      },
+      {
+        "date": "2024-12-21",
+        "ndvi": 0.787,
+        "daysAfterSowing": 61
+      },
+      {
+        "date": "2024-12-22",
+        "ndvi": 0.786,
+        "daysAfterSowing": 62
+      },
+      {
+        "date": "2024-12-23",
+        "ndvi": 0.863,
+        "daysAfterSowing": 63
+      },
+      {
+        "date": "2024-12-24",
+        "ndvi": 0.788,
+        "daysAfterSowing": 64
+      },
+      {
+        "date": "2024-12-25",
+        "ndvi": 0.854,
+        "daysAfterSowing": 65
+      },
+      {
+        "date": "2024-12-26",
+        "ndvi": 0.863,
+        "daysAfterSowing": 66
+      },
+      {
+        "date": "2024-12-27",
+        "ndvi": 0.803,
+        "daysAfterSowing": 67
+      },
+      {
+        "date": "2024-12-28",
+        "ndvi": 0.819,
+        "daysAfterSowing": 68
+      },
+      {
+        "date": "2024-12-29",
+        "ndvi": 0.831,
+        "daysAfterSowing": 69
+      },
+      {
+        "date": "2024-12-30",
+        "ndvi": 0.878,
+        "daysAfterSowing": 70
+      },
+      {
+        "date": "2024-12-31",
+        "ndvi": 0.827,
+        "daysAfterSowing": 71
+      },
+      {
+        "date": "2025-01-01",
+        "ndvi": 0.906,
+        "daysAfterSowing": 72
+      },
+      {
+        "date": "2025-01-02",
+        "ndvi": 0.865,
+        "daysAfterSowing": 73
+      },
+      {
+        "date": "2025-01-03",
+        "ndvi": 0.852,
+        "daysAfterSowing": 74
+      },
+      {
+        "date": "2025-01-04",
+        "ndvi": 0.893,
+        "daysAfterSowing": 75
+      },
+      {
+        "date": "2025-01-05",
+        "ndvi": 0.871,
+        "daysAfterSowing": 76
+      },
+      {
+        "date": "2025-01-06",
+        "ndvi": 0.824,
+        "daysAfterSowing": 77
+      },
+      {
+        "date": "2025-01-07",
+        "ndvi": 0.859,
+        "daysAfterSowing": 78
+      },
+      {
+        "date": "2025-01-08",
+        "ndvi": 0.809,
+        "daysAfterSowing": 79
+      },
+      {
+        "date": "2025-01-09",
+        "ndvi": 0.831,
+        "daysAfterSowing": 80
+      },
+      {
+        "date": "2025-01-10",
+        "ndvi": 0.809,
+        "daysAfterSowing": 81
+      },
+      {
+        "date": "2025-01-11",
+        "ndvi": 0.783,
+        "daysAfterSowing": 82
+      },
+      {
+        "date": "2025-01-12",
+        "ndvi": 0.785,
+        "daysAfterSowing": 83
+      },
+      {
+        "date": "2025-01-13",
+        "ndvi": 0.752,
+        "daysAfterSowing": 84
+      },
+      {
+        "date": "2025-01-14",
+        "ndvi": 0.786,
+        "daysAfterSowing": 85
+      },
+      {
+        "date": "2025-01-15",
+        "ndvi": 0.768,
+        "daysAfterSowing": 86
+      },
+      {
+        "date": "2025-01-16",
+        "ndvi": 0.795,
+        "daysAfterSowing": 87
+      },
+      {
+        "date": "2025-01-17",
+        "ndvi": 0.774,
+        "daysAfterSowing": 88
+      },
+      {
+        "date": "2025-01-18",
+        "ndvi": 0.75,
+        "daysAfterSowing": 89
+      }
+    ]
+  },
+  {
+    "fieldId": "6",
+    "data": [
+      {
+        "date": "2024-11-24",
+        "ndvi": 0.185,
+        "daysAfterSowing": 0
+      },
+      {
+        "date": "2024-11-25",
+        "ndvi": 0.163,
+        "daysAfterSowing": 1
+      },
+      {
+        "date": "2024-11-26",
+        "ndvi": 0.204,
+        "daysAfterSowing": 2
+      },
+      {
+        "date": "2024-11-27",
+        "ndvi": 0.226,
+        "daysAfterSowing": 3
+      },
+      {
+        "date": "2024-11-28",
+        "ndvi": 0.246,
+        "daysAfterSowing": 4
+      },
+      {
+        "date": "2024-11-29",
+        "ndvi": 0.271,
+        "daysAfterSowing": 5
+      },
+      {
+        "date": "2024-11-30",
+        "ndvi": 0.285,
+        "daysAfterSowing": 6
+      },
+      {
+        "date": "2024-12-01",
+        "ndvi": 0.28,
+        "daysAfterSowing": 7
+      },
+      {
+        "date": "2024-12-02",
+        "ndvi": 0.252,
+        "daysAfterSowing": 8
+      },
+      {
+        "date": "2024-12-03",
+        "ndvi": 0.241,
+        "daysAfterSowing": 9
+      },
+      {
+        "date": "2024-12-04",
+        "ndvi": 0.298,
+        "daysAfterSowing": 10
+      },
+      {
+        "date": "2024-12-05",
+        "ndvi": 0.247,
+        "daysAfterSowing": 11
+      },
+      {
+        "date": "2024-12-06",
+        "ndvi": 0.227,
+        "daysAfterSowing": 12
+      },
+      {
+        "date": "2024-12-07",
+        "ndvi": 0.24,
+        "daysAfterSowing": 13
+      },
+      {
+        "date": "2024-12-08",
+        "ndvi": 0.243,
+        "daysAfterSowing": 14
+      },
+      {
+        "date": "2024-12-09",
+        "ndvi": 0.28,
+        "daysAfterSowing": 15
+      },
+      {
+        "date": "2024-12-10",
+        "ndvi": 0.3,
+        "daysAfterSowing": 16
+      },
+      {
+        "date": "2024-12-11",
+        "ndvi": 0.328,
+        "daysAfterSowing": 17
+      },
+      {
+        "date": "2024-12-12",
+        "ndvi": 0.28,
+        "daysAfterSowing": 18
+      },
+      {
+        "date": "2024-12-13",
+        "ndvi": 0.275,
+        "daysAfterSowing": 19
+      },
+      {
+        "date": "2024-12-14",
+        "ndvi": 0.246,
+        "daysAfterSowing": 20
+      },
+      {
+        "date": "2024-12-15",
+        "ndvi": 0.288,
+        "daysAfterSowing": 21
+      },
+      {
+        "date": "2024-12-16",
+        "ndvi": 0.268,
+        "daysAfterSowing": 22
+      },
+      {
+        "date": "2024-12-17",
+        "ndvi": 0.332,
+        "daysAfterSowing": 23
+      },
+      {
+        "date": "2024-12-18",
+        "ndvi": 0.319,
+        "daysAfterSowing": 24
+      },
+      {
+        "date": "2024-12-19",
+        "ndvi": 0.291,
+        "daysAfterSowing": 25
+      },
+      {
+        "date": "2024-12-20",
+        "ndvi": 0.328,
+        "daysAfterSowing": 26
+      },
+      {
+        "date": "2024-12-21",
+        "ndvi": 0.258,
+        "daysAfterSowing": 27
+      },
+      {
+        "date": "2024-12-22",
+        "ndvi": 0.314,
+        "daysAfterSowing": 28
+      },
+      {
+        "date": "2024-12-23",
+        "ndvi": 0.313,
+        "daysAfterSowing": 29
+      },
+      {
+        "date": "2024-12-24",
+        "ndvi": 0.35,
+        "daysAfterSowing": 30
+      },
+      {
+        "date": "2024-12-25",
+        "ndvi": 0.281,
+        "daysAfterSowing": 31
+      },
+      {
+        "date": "2024-12-26",
+        "ndvi": 0.327,
+        "daysAfterSowing": 32
+      },
+      {
+        "date": "2024-12-27",
+        "ndvi": 0.297,
+        "daysAfterSowing": 33
+      },
+      {
+        "date": "2024-12-28",
+        "ndvi": 0.305,
+        "daysAfterSowing": 34
+      },
+      {
+        "date": "2024-12-29",
+        "ndvi": 0.321,
+        "daysAfterSowing": 35
+      },
+      {
+        "date": "2024-12-30",
+        "ndvi": 0.32,
+        "daysAfterSowing": 36
+      },
+      {
+        "date": "2024-12-31",
+        "ndvi": 0.34,
+        "daysAfterSowing": 37
+      },
+      {
+        "date": "2025-01-01",
+        "ndvi": 0.364,
+        "daysAfterSowing": 38
+      },
+      {
+        "date": "2025-01-02",
+        "ndvi": 0.415,
+        "daysAfterSowing": 39
+      },
+      {
+        "date": "2025-01-03",
+        "ndvi": 0.339,
+        "daysAfterSowing": 40
+      },
+      {
+        "date": "2025-01-04",
+        "ndvi": 0.387,
+        "daysAfterSowing": 41
+      },
+      {
+        "date": "2025-01-05",
+        "ndvi": 0.451,
+        "daysAfterSowing": 42
+      },
+      {
+        "date": "2025-01-06",
+        "ndvi": 0.416,
+        "daysAfterSowing": 43
+      },
+      {
+        "date": "2025-01-07",
+        "ndvi": 0.422,
+        "daysAfterSowing": 44
+      },
+      {
+        "date": "2025-01-08",
+        "ndvi": 0.44,
+        "daysAfterSowing": 45
+      },
+      {
+        "date": "2025-01-09",
+        "ndvi": 0.479,
+        "daysAfterSowing": 46
+      },
+      {
+        "date": "2025-01-10",
+        "ndvi": 0.435,
+        "daysAfterSowing": 47
+      },
+      {
+        "date": "2025-01-11",
+        "ndvi": 0.465,
+        "daysAfterSowing": 48
+      },
+      {
+        "date": "2025-01-12",
+        "ndvi": 0.485,
+        "daysAfterSowing": 49
+      },
+      {
+        "date": "2025-01-13",
+        "ndvi": 0.478,
+        "daysAfterSowing": 50
+      },
+      {
+        "date": "2025-01-14",
+        "ndvi": 0.527,
+        "daysAfterSowing": 51
+      },
+      {
+        "date": "2025-01-15",
+        "ndvi": 0.535,
+        "daysAfterSowing": 52
+      },
+      {
+        "date": "2025-01-16",
+        "ndvi": 0.576,
+        "daysAfterSowing": 53
+      },
+      {
+        "date": "2025-01-17",
+        "ndvi": 0.59,
+        "daysAfterSowing": 54
+      },
+      {
+        "date": "2025-01-18",
+        "ndvi": 0.634,
+        "daysAfterSowing": 55
+      },
+      {
+        "date": "2025-01-19",
+        "ndvi": 0.656,
+        "daysAfterSowing": 56
+      },
+      {
+        "date": "2025-01-20",
+        "ndvi": 0.675,
+        "daysAfterSowing": 57
+      },
+      {
+        "date": "2025-01-21",
+        "ndvi": 0.686,
+        "daysAfterSowing": 58
+      },
+      {
+        "date": "2025-01-22",
+        "ndvi": 0.692,
+        "daysAfterSowing": 59
+      },
+      {
+        "date": "2025-01-23",
+        "ndvi": 0.647,
+        "daysAfterSowing": 60
+      },
+      {
+        "date": "2025-01-24",
+        "ndvi": 0.681,
+        "daysAfterSowing": 61
+      },
+      {
+        "date": "2025-01-25",
+        "ndvi": 0.712,
+        "daysAfterSowing": 62
+      },
+      {
+        "date": "2025-01-26",
+        "ndvi": 0.708,
+        "daysAfterSowing": 63
+      },
+      {
+        "date": "2025-01-27",
+        "ndvi": 0.762,
+        "daysAfterSowing": 64
+      },
+      {
+        "date": "2025-01-28",
+        "ndvi": 0.767,
+        "daysAfterSowing": 65
+      },
+      {
+        "date": "2025-01-29",
+        "ndvi": 0.771,
+        "daysAfterSowing": 66
+      },
+      {
+        "date": "2025-01-30",
+        "ndvi": 0.728,
+        "daysAfterSowing": 67
+      },
+      {
+        "date": "2025-01-31",
+        "ndvi": 0.749,
+        "daysAfterSowing": 68
+      },
+      {
+        "date": "2025-02-01",
+        "ndvi": 0.749,
+        "daysAfterSowing": 69
+      },
+      {
+        "date": "2025-02-02",
+        "ndvi": 0.765,
+        "daysAfterSowing": 70
+      },
+      {
+        "date": "2025-02-03",
+        "ndvi": 0.8,
+        "daysAfterSowing": 71
+      },
+      {
+        "date": "2025-02-04",
+        "ndvi": 0.806,
+        "daysAfterSowing": 72
+      },
+      {
+        "date": "2025-02-05",
+        "ndvi": 0.817,
+        "daysAfterSowing": 73
+      },
+      {
+        "date": "2025-02-06",
+        "ndvi": 0.819,
+        "daysAfterSowing": 74
+      },
+      {
+        "date": "2025-02-07",
+        "ndvi": 0.745,
+        "daysAfterSowing": 75
+      },
+      {
+        "date": "2025-02-08",
+        "ndvi": 0.821,
+        "daysAfterSowing": 76
+      },
+      {
+        "date": "2025-02-09",
+        "ndvi": 0.761,
+        "daysAfterSowing": 77
+      },
+      {
+        "date": "2025-02-10",
+        "ndvi": 0.823,
+        "daysAfterSowing": 78
+      },
+      {
+        "date": "2025-02-11",
+        "ndvi": 0.767,
+        "daysAfterSowing": 79
+      },
+      {
+        "date": "2025-02-12",
+        "ndvi": 0.753,
+        "daysAfterSowing": 80
+      },
+      {
+        "date": "2025-02-13",
+        "ndvi": 0.75,
+        "daysAfterSowing": 81
+      },
+      {
+        "date": "2025-02-14",
+        "ndvi": 0.783,
+        "daysAfterSowing": 82
+      },
+      {
+        "date": "2025-02-15",
+        "ndvi": 0.718,
+        "daysAfterSowing": 83
+      },
+      {
+        "date": "2025-02-16",
+        "ndvi": 0.779,
+        "daysAfterSowing": 84
+      },
+      {
+        "date": "2025-02-17",
+        "ndvi": 0.725,
+        "daysAfterSowing": 85
+      },
+      {
+        "date": "2025-02-18",
+        "ndvi": 0.737,
+        "daysAfterSowing": 86
+      },
+      {
+        "date": "2025-02-19",
+        "ndvi": 0.74,
+        "daysAfterSowing": 87
+      },
+      {
+        "date": "2025-02-20",
+        "ndvi": 0.701,
+        "daysAfterSowing": 88
+      },
+      {
+        "date": "2025-02-21",
+        "ndvi": 0.686,
+        "daysAfterSowing": 89
+      }
+    ]
+  },
+  {
+    "fieldId": "7",
+    "data": [
+      {
+        "date": "2024-11-27",
+        "ndvi": 0.196,
+        "daysAfterSowing": 0
+      },
+      {
+        "date": "2024-11-28",
+        "ndvi": 0.237,
+        "daysAfterSowing": 1
+      },
+      {
+        "date": "2024-11-29",
+        "ndvi": 0.255,
+        "daysAfterSowing": 2
+      },
+      {
+        "date": "2024-11-30",
+        "ndvi": 0.171,
+        "daysAfterSowing": 3
+      },
+      {
+        "date": "2024-12-01",
+        "ndvi": 0.253,
+        "daysAfterSowing": 4
+      },
+      {
+        "date": "2024-12-02",
+        "ndvi": 0.197,
+        "daysAfterSowing": 5
+      },
+      {
+        "date": "2024-12-03",
+        "ndvi": 0.262,
+        "daysAfterSowing": 6
+      },
+      {
+        "date": "2024-12-04",
+        "ndvi": 0.192,
+        "daysAfterSowing": 7
+      },
+      {
+        "date": "2024-12-05",
+        "ndvi": 0.261,
+        "daysAfterSowing": 8
+      },
+      {
+        "date": "2024-12-06",
+        "ndvi": 0.246,
+        "daysAfterSowing": 9
+      },
+      {
+        "date": "2024-12-07",
+        "ndvi": 0.292,
+        "daysAfterSowing": 10
+      },
+      {
+        "date": "2024-12-08",
+        "ndvi": 0.229,
+        "daysAfterSowing": 11
+      },
+      {
+        "date": "2024-12-09",
+        "ndvi": 0.218,
+        "daysAfterSowing": 12
+      },
+      {
+        "date": "2024-12-10",
+        "ndvi": 0.28,
+        "daysAfterSowing": 13
+      },
+      {
+        "date": "2024-12-11",
+        "ndvi": 0.25,
+        "daysAfterSowing": 14
+      },
+      {
+        "date": "2024-12-12",
+        "ndvi": 0.328,
+        "daysAfterSowing": 15
+      },
+      {
+        "date": "2024-12-13",
+        "ndvi": 0.314,
+        "daysAfterSowing": 16
+      },
+      {
+        "date": "2024-12-14",
+        "ndvi": 0.318,
+        "daysAfterSowing": 17
+      },
+      {
+        "date": "2024-12-15",
+        "ndvi": 0.25,
+        "daysAfterSowing": 18
+      },
+      {
+        "date": "2024-12-16",
+        "ndvi": 0.291,
+        "daysAfterSowing": 19
+      },
+      {
+        "date": "2024-12-17",
+        "ndvi": 0.256,
+        "daysAfterSowing": 20
+      },
+      {
+        "date": "2024-12-18",
+        "ndvi": 0.323,
+        "daysAfterSowing": 21
+      },
+      {
+        "date": "2024-12-19",
+        "ndvi": 0.272,
+        "daysAfterSowing": 22
+      },
+      {
+        "date": "2024-12-20",
+        "ndvi": 0.293,
+        "daysAfterSowing": 23
+      },
+      {
+        "date": "2024-12-21",
+        "ndvi": 0.301,
+        "daysAfterSowing": 24
+      },
+      {
+        "date": "2024-12-22",
+        "ndvi": 0.308,
+        "daysAfterSowing": 25
+      },
+      {
+        "date": "2024-12-23",
+        "ndvi": 0.326,
+        "daysAfterSowing": 26
+      },
+      {
+        "date": "2024-12-24",
+        "ndvi": 0.312,
+        "daysAfterSowing": 27
+      },
+      {
+        "date": "2024-12-25",
+        "ndvi": 0.34,
+        "daysAfterSowing": 28
+      },
+      {
+        "date": "2024-12-26",
+        "ndvi": 0.365,
+        "daysAfterSowing": 29
+      },
+      {
+        "date": "2024-12-27",
+        "ndvi": 0.431,
+        "daysAfterSowing": 30
+      },
+      {
+        "date": "2024-12-28",
+        "ndvi": 0.397,
+        "daysAfterSowing": 31
+      },
+      {
+        "date": "2024-12-29",
+        "ndvi": 0.446,
+        "daysAfterSowing": 32
+      },
+      {
+        "date": "2024-12-30",
+        "ndvi": 0.421,
+        "daysAfterSowing": 33
+      },
+      {
+        "date": "2024-12-31",
+        "ndvi": 0.459,
+        "daysAfterSowing": 34
+      },
+      {
+        "date": "2025-01-01",
+        "ndvi": 0.459,
+        "daysAfterSowing": 35
+      },
+      {
+        "date": "2025-01-02",
+        "ndvi": 0.503,
+        "daysAfterSowing": 36
+      },
+      {
+        "date": "2025-01-03",
+        "ndvi": 0.494,
+        "daysAfterSowing": 37
+      },
+      {
+        "date": "2025-01-04",
+        "ndvi": 0.575,
+        "daysAfterSowing": 38
+      },
+      {
+        "date": "2025-01-05",
+        "ndvi": 0.539,
+        "daysAfterSowing": 39
+      },
+      {
+        "date": "2025-01-06",
+        "ndvi": 0.576,
+        "daysAfterSowing": 40
+      },
+      {
+        "date": "2025-01-07",
+        "ndvi": 0.619,
+        "daysAfterSowing": 41
+      },
+      {
+        "date": "2025-01-08",
+        "ndvi": 0.605,
+        "daysAfterSowing": 42
+      },
+      {
+        "date": "2025-01-09",
+        "ndvi": 0.638,
+        "daysAfterSowing": 43
+      },
+      {
+        "date": "2025-01-10",
+        "ndvi": 0.66,
+        "daysAfterSowing": 44
+      },
+      {
+        "date": "2025-01-11",
+        "ndvi": 0.636,
+        "daysAfterSowing": 45
+      },
+      {
+        "date": "2025-01-12",
+        "ndvi": 0.675,
+        "daysAfterSowing": 46
+      },
+      {
+        "date": "2025-01-13",
+        "ndvi": 0.657,
+        "daysAfterSowing": 47
+      },
+      {
+        "date": "2025-01-14",
+        "ndvi": 0.646,
+        "daysAfterSowing": 48
+      },
+      {
+        "date": "2025-01-15",
+        "ndvi": 0.697,
+        "daysAfterSowing": 49
+      },
+      {
+        "date": "2025-01-16",
+        "ndvi": 0.725,
+        "daysAfterSowing": 50
+      },
+      {
+        "date": "2025-01-17",
+        "ndvi": 0.739,
+        "daysAfterSowing": 51
+      },
+      {
+        "date": "2025-01-18",
+        "ndvi": 0.739,
+        "daysAfterSowing": 52
+      },
+      {
+        "date": "2025-01-19",
+        "ndvi": 0.703,
+        "daysAfterSowing": 53
+      },
+      {
+        "date": "2025-01-20",
+        "ndvi": 0.764,
+        "daysAfterSowing": 54
+      },
+      {
+        "date": "2025-01-21",
+        "ndvi": 0.772,
+        "daysAfterSowing": 55
+      },
+      {
+        "date": "2025-01-22",
+        "ndvi": 0.792,
+        "daysAfterSowing": 56
+      },
+      {
+        "date": "2025-01-23",
+        "ndvi": 0.71,
+        "daysAfterSowing": 57
+      },
+      {
+        "date": "2025-01-24",
+        "ndvi": 0.796,
+        "daysAfterSowing": 58
+      },
+      {
+        "date": "2025-01-25",
+        "ndvi": 0.799,
+        "daysAfterSowing": 59
+      },
+      {
+        "date": "2025-01-26",
+        "ndvi": 0.743,
+        "daysAfterSowing": 60
+      },
+      {
+        "date": "2025-01-27",
+        "ndvi": 0.773,
+        "daysAfterSowing": 61
+      },
+      {
+        "date": "2025-01-28",
+        "ndvi": 0.752,
+        "daysAfterSowing": 62
+      },
+      {
+        "date": "2025-01-29",
+        "ndvi": 0.783,
+        "daysAfterSowing": 63
+      },
+      {
+        "date": "2025-01-30",
+        "ndvi": 0.823,
+        "daysAfterSowing": 64
+      },
+      {
+        "date": "2025-01-31",
+        "ndvi": 0.765,
+        "daysAfterSowing": 65
+      },
+      {
+        "date": "2025-02-01",
+        "ndvi": 0.825,
+        "daysAfterSowing": 66
+      },
+      {
+        "date": "2025-02-02",
+        "ndvi": 0.814,
+        "daysAfterSowing": 67
+      },
+      {
+        "date": "2025-02-03",
+        "ndvi": 0.78,
+        "daysAfterSowing": 68
+      },
+      {
+        "date": "2025-02-04",
+        "ndvi": 0.789,
+        "daysAfterSowing": 69
+      },
+      {
+        "date": "2025-02-05",
+        "ndvi": 0.821,
+        "daysAfterSowing": 70
+      },
+      {
+        "date": "2025-02-06",
+        "ndvi": 0.853,
+        "daysAfterSowing": 71
+      },
+      {
+        "date": "2025-02-07",
+        "ndvi": 0.814,
+        "daysAfterSowing": 72
+      },
+      {
+        "date": "2025-02-08",
+        "ndvi": 0.821,
+        "daysAfterSowing": 73
+      },
+      {
+        "date": "2025-02-09",
+        "ndvi": 0.804,
+        "daysAfterSowing": 74
+      },
+      {
+        "date": "2025-02-10",
+        "ndvi": 0.829,
+        "daysAfterSowing": 75
+      },
+      {
+        "date": "2025-02-11",
+        "ndvi": 0.766,
+        "daysAfterSowing": 76
+      },
+      {
+        "date": "2025-02-12",
+        "ndvi": 0.844,
+        "daysAfterSowing": 77
+      },
+      {
+        "date": "2025-02-13",
+        "ndvi": 0.812,
+        "daysAfterSowing": 78
+      },
+      {
+        "date": "2025-02-14",
+        "ndvi": 0.746,
+        "daysAfterSowing": 79
+      },
+      {
+        "date": "2025-02-15",
+        "ndvi": 0.825,
+        "daysAfterSowing": 80
+      },
+      {
+        "date": "2025-02-16",
+        "ndvi": 0.754,
+        "daysAfterSowing": 81
+      },
+      {
+        "date": "2025-02-17",
+        "ndvi": 0.791,
+        "daysAfterSowing": 82
+      },
+      {
+        "date": "2025-02-18",
+        "ndvi": 0.794,
+        "daysAfterSowing": 83
+      },
+      {
+        "date": "2025-02-19",
+        "ndvi": 0.717,
+        "daysAfterSowing": 84
+      },
+      {
+        "date": "2025-02-20",
+        "ndvi": 0.788,
+        "daysAfterSowing": 85
+      },
+      {
+        "date": "2025-02-21",
+        "ndvi": 0.699,
+        "daysAfterSowing": 86
+      },
+      {
+        "date": "2025-02-22",
+        "ndvi": 0.756,
+        "daysAfterSowing": 87
+      },
+      {
+        "date": "2025-02-23",
+        "ndvi": 0.708,
+        "daysAfterSowing": 88
+      },
+      {
+        "date": "2025-02-24",
+        "ndvi": 0.73,
+        "daysAfterSowing": 89
+      }
+    ]
+  },
+  {
+    "fieldId": "8",
+    "data": [
+      {
+        "date": "2024-11-10",
+        "ndvi": 0.233,
+        "daysAfterSowing": 0
+      },
+      {
+        "date": "2024-11-11",
+        "ndvi": 0.281,
+        "daysAfterSowing": 1
+      },
+      {
+        "date": "2024-11-12",
+        "ndvi": 0.3,
+        "daysAfterSowing": 2
+      },
+      {
+        "date": "2024-11-13",
+        "ndvi": 0.246,
+        "daysAfterSowing": 3
+      },
+      {
+        "date": "2024-11-14",
+        "ndvi": 0.263,
+        "daysAfterSowing": 4
+      },
+      {
+        "date": "2024-11-15",
+        "ndvi": 0.28,
+        "daysAfterSowing": 5
+      },
+      {
+        "date": "2024-11-16",
+        "ndvi": 0.317,
+        "daysAfterSowing": 6
+      },
+      {
+        "date": "2024-11-17",
+        "ndvi": 0.263,
+        "daysAfterSowing": 7
+      },
+      {
+        "date": "2024-11-18",
+        "ndvi": 0.322,
+        "daysAfterSowing": 8
+      },
+      {
+        "date": "2024-11-19",
+        "ndvi": 0.337,
+        "daysAfterSowing": 9
+      },
+      {
+        "date": "2024-11-20",
+        "ndvi": 0.319,
+        "daysAfterSowing": 10
+      },
+      {
+        "date": "2024-11-21",
+        "ndvi": 0.283,
+        "daysAfterSowing": 11
+      },
+      {
+        "date": "2024-11-22",
+        "ndvi": 0.303,
+        "daysAfterSowing": 12
+      },
+      {
+        "date": "2024-11-23",
+        "ndvi": 0.283,
+        "daysAfterSowing": 13
+      },
+      {
+        "date": "2024-11-24",
+        "ndvi": 0.318,
+        "daysAfterSowing": 14
+      },
+      {
+        "date": "2024-11-25",
+        "ndvi": 0.326,
+        "daysAfterSowing": 15
+      },
+      {
+        "date": "2024-11-26",
+        "ndvi": 0.38,
+        "daysAfterSowing": 16
+      },
+      {
+        "date": "2024-11-27",
+        "ndvi": 0.361,
+        "daysAfterSowing": 17
+      },
+      {
+        "date": "2024-11-28",
+        "ndvi": 0.358,
+        "daysAfterSowing": 18
+      },
+      {
+        "date": "2024-11-29",
+        "ndvi": 0.318,
+        "daysAfterSowing": 19
+      },
+      {
+        "date": "2024-11-30",
+        "ndvi": 0.305,
+        "daysAfterSowing": 20
+      },
+      {
+        "date": "2024-12-01",
+        "ndvi": 0.315,
+        "daysAfterSowing": 21
+      },
+      {
+        "date": "2024-12-02",
+        "ndvi": 0.312,
+        "daysAfterSowing": 22
+      },
+      {
+        "date": "2024-12-03",
+        "ndvi": 0.37,
+        "daysAfterSowing": 23
+      },
+      {
+        "date": "2024-12-04",
+        "ndvi": 0.407,
+        "daysAfterSowing": 24
+      },
+      {
+        "date": "2024-12-05",
+        "ndvi": 0.388,
+        "daysAfterSowing": 25
+      },
+      {
+        "date": "2024-12-06",
+        "ndvi": 0.388,
+        "daysAfterSowing": 26
+      },
+      {
+        "date": "2024-12-07",
+        "ndvi": 0.333,
+        "daysAfterSowing": 27
+      },
+      {
+        "date": "2024-12-08",
+        "ndvi": 0.346,
+        "daysAfterSowing": 28
+      },
+      {
+        "date": "2024-12-09",
+        "ndvi": 0.429,
+        "daysAfterSowing": 29
+      },
+      {
+        "date": "2024-12-10",
+        "ndvi": 0.388,
+        "daysAfterSowing": 30
+      },
+      {
+        "date": "2024-12-11",
+        "ndvi": 0.422,
+        "daysAfterSowing": 31
+      },
+      {
+        "date": "2024-12-12",
+        "ndvi": 0.441,
+        "daysAfterSowing": 32
+      },
+      {
+        "date": "2024-12-13",
+        "ndvi": 0.422,
+        "daysAfterSowing": 33
+      },
+      {
+        "date": "2024-12-14",
+        "ndvi": 0.429,
+        "daysAfterSowing": 34
+      },
+      {
+        "date": "2024-12-15",
+        "ndvi": 0.465,
+        "daysAfterSowing": 35
+      },
+      {
+        "date": "2024-12-16",
+        "ndvi": 0.474,
+        "daysAfterSowing": 36
+      },
+      {
+        "date": "2024-12-17",
+        "ndvi": 0.499,
+        "daysAfterSowing": 37
+      },
+      {
+        "date": "2024-12-18",
+        "ndvi": 0.457,
+        "daysAfterSowing": 38
+      },
+      {
+        "date": "2024-12-19",
+        "ndvi": 0.52,
+        "daysAfterSowing": 39
+      },
+      {
+        "date": "2024-12-20",
+        "ndvi": 0.505,
+        "daysAfterSowing": 40
+      },
+      {
+        "date": "2024-12-21",
+        "ndvi": 0.567,
+        "daysAfterSowing": 41
+      },
+      {
+        "date": "2024-12-22",
+        "ndvi": 0.537,
+        "daysAfterSowing": 42
+      },
+      {
+        "date": "2024-12-23",
+        "ndvi": 0.571,
+        "daysAfterSowing": 43
+      },
+      {
+        "date": "2024-12-24",
+        "ndvi": 0.54,
+        "daysAfterSowing": 44
+      },
+      {
+        "date": "2024-12-25",
+        "ndvi": 0.62,
+        "daysAfterSowing": 45
+      },
+      {
+        "date": "2024-12-26",
+        "ndvi": 0.613,
+        "daysAfterSowing": 46
+      },
+      {
+        "date": "2024-12-27",
+        "ndvi": 0.583,
+        "daysAfterSowing": 47
+      },
+      {
+        "date": "2024-12-28",
+        "ndvi": 0.669,
+        "daysAfterSowing": 48
+      },
+      {
+        "date": "2024-12-29",
+        "ndvi": 0.602,
+        "daysAfterSowing": 49
+      },
+      {
+        "date": "2024-12-30",
+        "ndvi": 0.624,
+        "daysAfterSowing": 50
+      },
+      {
+        "date": "2024-12-31",
+        "ndvi": 0.639,
+        "daysAfterSowing": 51
+      },
+      {
+        "date": "2025-01-01",
+        "ndvi": 0.737,
+        "daysAfterSowing": 52
+      },
+      {
+        "date": "2025-01-02",
+        "ndvi": 0.692,
+        "daysAfterSowing": 53
+      },
+      {
+        "date": "2025-01-03",
+        "ndvi": 0.671,
+        "daysAfterSowing": 54
+      },
+      {
+        "date": "2025-01-04",
+        "ndvi": 0.735,
+        "daysAfterSowing": 55
+      },
+      {
+        "date": "2025-01-05",
+        "ndvi": 0.711,
+        "daysAfterSowing": 56
+      },
+      {
+        "date": "2025-01-06",
+        "ndvi": 0.715,
+        "daysAfterSowing": 57
+      },
+      {
+        "date": "2025-01-07",
+        "ndvi": 0.771,
+        "daysAfterSowing": 58
+      },
+      {
+        "date": "2025-01-08",
+        "ndvi": 0.791,
+        "daysAfterSowing": 59
+      },
+      {
+        "date": "2025-01-09",
+        "ndvi": 0.742,
+        "daysAfterSowing": 60
+      },
+      {
+        "date": "2025-01-10",
+        "ndvi": 0.813,
+        "daysAfterSowing": 61
+      },
+      {
+        "date": "2025-01-11",
+        "ndvi": 0.802,
+        "daysAfterSowing": 62
+      },
+      {
+        "date": "2025-01-12",
+        "ndvi": 0.844,
+        "daysAfterSowing": 63
+      },
+      {
+        "date": "2025-01-13",
+        "ndvi": 0.846,
+        "daysAfterSowing": 64
+      },
+      {
+        "date": "2025-01-14",
+        "ndvi": 0.855,
+        "daysAfterSowing": 65
+      },
+      {
+        "date": "2025-01-15",
+        "ndvi": 0.867,
+        "daysAfterSowing": 66
+      },
+      {
+        "date": "2025-01-16",
+        "ndvi": 0.872,
+        "daysAfterSowing": 67
+      },
+      {
+        "date": "2025-01-17",
+        "ndvi": 0.829,
+        "daysAfterSowing": 68
+      },
+      {
+        "date": "2025-01-18",
+        "ndvi": 0.864,
+        "daysAfterSowing": 69
+      },
+      {
+        "date": "2025-01-19",
+        "ndvi": 0.854,
+        "daysAfterSowing": 70
+      },
+      {
+        "date": "2025-01-20",
+        "ndvi": 0.866,
+        "daysAfterSowing": 71
+      },
+      {
+        "date": "2025-01-21",
+        "ndvi": 0.911,
+        "daysAfterSowing": 72
+      },
+      {
+        "date": "2025-01-22",
+        "ndvi": 0.886,
+        "daysAfterSowing": 73
+      },
+      {
+        "date": "2025-01-23",
+        "ndvi": 0.826,
+        "daysAfterSowing": 74
+      },
+      {
+        "date": "2025-01-24",
+        "ndvi": 0.813,
+        "daysAfterSowing": 75
+      },
+      {
+        "date": "2025-01-25",
+        "ndvi": 0.84,
+        "daysAfterSowing": 76
+      },
+      {
+        "date": "2025-01-26",
+        "ndvi": 0.855,
+        "daysAfterSowing": 77
+      },
+      {
+        "date": "2025-01-27",
+        "ndvi": 0.854,
+        "daysAfterSowing": 78
+      },
+      {
+        "date": "2025-01-28",
+        "ndvi": 0.864,
+        "daysAfterSowing": 79
+      },
+      {
+        "date": "2025-01-29",
+        "ndvi": 0.857,
+        "daysAfterSowing": 80
+      },
+      {
+        "date": "2025-01-30",
+        "ndvi": 0.861,
+        "daysAfterSowing": 81
+      },
+      {
+        "date": "2025-01-31",
+        "ndvi": 0.804,
+        "daysAfterSowing": 82
+      },
+      {
+        "date": "2025-02-01",
+        "ndvi": 0.78,
+        "daysAfterSowing": 83
+      },
+      {
+        "date": "2025-02-02",
+        "ndvi": 0.821,
+        "daysAfterSowing": 84
+      },
+      {
+        "date": "2025-02-03",
+        "ndvi": 0.783,
+        "daysAfterSowing": 85
+      },
+      {
+        "date": "2025-02-04",
+        "ndvi": 0.814,
+        "daysAfterSowing": 86
+      },
+      {
+        "date": "2025-02-05",
+        "ndvi": 0.768,
+        "daysAfterSowing": 87
+      },
+      {
+        "date": "2025-02-06",
+        "ndvi": 0.759,
+        "daysAfterSowing": 88
+      },
+      {
+        "date": "2025-02-07",
+        "ndvi": 0.788,
+        "daysAfterSowing": 89
+      }
+    ]
+  },
+  {
+    "fieldId": "9",
+    "data": [
+      {
+        "date": "2024-11-13",
+        "ndvi": 0.238,
+        "daysAfterSowing": 0
+      },
+      {
+        "date": "2024-11-14",
+        "ndvi": 0.211,
+        "daysAfterSowing": 1
+      },
+      {
+        "date": "2024-11-15",
+        "ndvi": 0.267,
+        "daysAfterSowing": 2
+      },
+      {
+        "date": "2024-11-16",
+        "ndvi": 0.187,
+        "daysAfterSowing": 3
+      },
+      {
+        "date": "2024-11-17",
+        "ndvi": 0.214,
+        "daysAfterSowing": 4
+      },
+      {
+        "date": "2024-11-18",
+        "ndvi": 0.223,
+        "daysAfterSowing": 5
+      },
+      {
+        "date": "2024-11-19",
+        "ndvi": 0.25,
+        "daysAfterSowing": 6
+      },
+      {
+        "date": "2024-11-20",
+        "ndvi": 0.238,
+        "daysAfterSowing": 7
+      },
+      {
+        "date": "2024-11-21",
+        "ndvi": 0.229,
+        "daysAfterSowing": 8
+      },
+      {
+        "date": "2024-11-22",
+        "ndvi": 0.296,
+        "daysAfterSowing": 9
+      },
+      {
+        "date": "2024-11-23",
+        "ndvi": 0.268,
+        "daysAfterSowing": 10
+      },
+      {
+        "date": "2024-11-24",
+        "ndvi": 0.247,
+        "daysAfterSowing": 11
+      },
+      {
+        "date": "2024-11-25",
+        "ndvi": 0.221,
+        "daysAfterSowing": 12
+      },
+      {
+        "date": "2024-11-26",
+        "ndvi": 0.26,
+        "daysAfterSowing": 13
+      },
+      {
+        "date": "2024-11-27",
+        "ndvi": 0.248,
+        "daysAfterSowing": 14
+      },
+      {
+        "date": "2024-11-28",
+        "ndvi": 0.229,
+        "daysAfterSowing": 15
+      },
+      {
+        "date": "2024-11-29",
+        "ndvi": 0.264,
+        "daysAfterSowing": 16
+      },
+      {
+        "date": "2024-11-30",
+        "ndvi": 0.274,
+        "daysAfterSowing": 17
+      },
+      {
+        "date": "2024-12-01",
+        "ndvi": 0.267,
+        "daysAfterSowing": 18
+      },
+      {
+        "date": "2024-12-02",
+        "ndvi": 0.278,
+        "daysAfterSowing": 19
+      },
+      {
+        "date": "2024-12-03",
+        "ndvi": 0.317,
+        "daysAfterSowing": 20
+      },
+      {
+        "date": "2024-12-04",
+        "ndvi": 0.264,
+        "daysAfterSowing": 21
+      },
+      {
+        "date": "2024-12-05",
+        "ndvi": 0.311,
+        "daysAfterSowing": 22
+      },
+      {
+        "date": "2024-12-06",
+        "ndvi": 0.283,
+        "daysAfterSowing": 23
+      },
+      {
+        "date": "2024-12-07",
+        "ndvi": 0.275,
+        "daysAfterSowing": 24
+      },
+      {
+        "date": "2024-12-08",
+        "ndvi": 0.329,
+        "daysAfterSowing": 25
+      },
+      {
+        "date": "2024-12-09",
+        "ndvi": 0.271,
+        "daysAfterSowing": 26
+      },
+      {
+        "date": "2024-12-10",
+        "ndvi": 0.313,
+        "daysAfterSowing": 27
+      },
+      {
+        "date": "2024-12-11",
+        "ndvi": 0.286,
+        "daysAfterSowing": 28
+      },
+      {
+        "date": "2024-12-12",
+        "ndvi": 0.274,
+        "daysAfterSowing": 29
+      },
+      {
+        "date": "2024-12-13",
+        "ndvi": 0.314,
+        "daysAfterSowing": 30
+      },
+      {
+        "date": "2024-12-14",
+        "ndvi": 0.294,
+        "daysAfterSowing": 31
+      },
+      {
+        "date": "2024-12-15",
+        "ndvi": 0.348,
+        "daysAfterSowing": 32
+      },
+      {
+        "date": "2024-12-16",
+        "ndvi": 0.339,
+        "daysAfterSowing": 33
+      },
+      {
+        "date": "2024-12-17",
+        "ndvi": 0.296,
+        "daysAfterSowing": 34
+      },
+      {
+        "date": "2024-12-18",
+        "ndvi": 0.357,
+        "daysAfterSowing": 35
+      },
+      {
+        "date": "2024-12-19",
+        "ndvi": 0.318,
+        "daysAfterSowing": 36
+      },
+      {
+        "date": "2024-12-20",
+        "ndvi": 0.391,
+        "daysAfterSowing": 37
+      },
+      {
+        "date": "2024-12-21",
+        "ndvi": 0.331,
+        "daysAfterSowing": 38
+      },
+      {
+        "date": "2024-12-22",
+        "ndvi": 0.363,
+        "daysAfterSowing": 39
+      },
+      {
+        "date": "2024-12-23",
+        "ndvi": 0.43,
+        "daysAfterSowing": 40
+      },
+      {
+        "date": "2024-12-24",
+        "ndvi": 0.374,
+        "daysAfterSowing": 41
+      },
+      {
+        "date": "2024-12-25",
+        "ndvi": 0.385,
+        "daysAfterSowing": 42
+      },
+      {
+        "date": "2024-12-26",
+        "ndvi": 0.454,
+        "daysAfterSowing": 43
+      },
+      {
+        "date": "2024-12-27",
+        "ndvi": 0.447,
+        "daysAfterSowing": 44
+      },
+      {
+        "date": "2024-12-28",
+        "ndvi": 0.445,
+        "daysAfterSowing": 45
+      },
+      {
+        "date": "2024-12-29",
+        "ndvi": 0.447,
+        "daysAfterSowing": 46
+      },
+      {
+        "date": "2024-12-30",
+        "ndvi": 0.498,
+        "daysAfterSowing": 47
+      },
+      {
+        "date": "2024-12-31",
+        "ndvi": 0.509,
+        "daysAfterSowing": 48
+      },
+      {
+        "date": "2025-01-01",
+        "ndvi": 0.504,
+        "daysAfterSowing": 49
+      },
+      {
+        "date": "2025-01-02",
+        "ndvi": 0.502,
+        "daysAfterSowing": 50
+      },
+      {
+        "date": "2025-01-03",
+        "ndvi": 0.578,
+        "daysAfterSowing": 51
+      },
+      {
+        "date": "2025-01-04",
+        "ndvi": 0.537,
+        "daysAfterSowing": 52
+      },
+      {
+        "date": "2025-01-05",
+        "ndvi": 0.597,
+        "daysAfterSowing": 53
+      },
+      {
+        "date": "2025-01-06",
+        "ndvi": 0.545,
+        "daysAfterSowing": 54
+      },
+      {
+        "date": "2025-01-07",
+        "ndvi": 0.601,
+        "daysAfterSowing": 55
+      },
+      {
+        "date": "2025-01-08",
+        "ndvi": 0.66,
+        "daysAfterSowing": 56
+      },
+      {
+        "date": "2025-01-09",
+        "ndvi": 0.645,
+        "daysAfterSowing": 57
+      },
+      {
+        "date": "2025-01-10",
+        "ndvi": 0.646,
+        "daysAfterSowing": 58
+      },
+      {
+        "date": "2025-01-11",
+        "ndvi": 0.621,
+        "daysAfterSowing": 59
+      },
+      {
+        "date": "2025-01-12",
+        "ndvi": 0.643,
+        "daysAfterSowing": 60
+      },
+      {
+        "date": "2025-01-13",
+        "ndvi": 0.655,
+        "daysAfterSowing": 61
+      },
+      {
+        "date": "2025-01-14",
+        "ndvi": 0.689,
+        "daysAfterSowing": 62
+      },
+      {
+        "date": "2025-01-15",
+        "ndvi": 0.709,
+        "daysAfterSowing": 63
+      },
+      {
+        "date": "2025-01-16",
+        "ndvi": 0.734,
+        "daysAfterSowing": 64
+      },
+      {
+        "date": "2025-01-17",
+        "ndvi": 0.778,
+        "daysAfterSowing": 65
+      },
+      {
+        "date": "2025-01-18",
+        "ndvi": 0.796,
+        "daysAfterSowing": 66
+      },
+      {
+        "date": "2025-01-19",
+        "ndvi": 0.728,
+        "daysAfterSowing": 67
+      },
+      {
+        "date": "2025-01-20",
+        "ndvi": 0.727,
+        "daysAfterSowing": 68
+      },
+      {
+        "date": "2025-01-21",
+        "ndvi": 0.796,
+        "daysAfterSowing": 69
+      },
+      {
+        "date": "2025-01-22",
+        "ndvi": 0.804,
+        "daysAfterSowing": 70
+      },
+      {
+        "date": "2025-01-23",
+        "ndvi": 0.75,
+        "daysAfterSowing": 71
+      },
+      {
+        "date": "2025-01-24",
+        "ndvi": 0.752,
+        "daysAfterSowing": 72
+      },
+      {
+        "date": "2025-01-25",
+        "ndvi": 0.836,
+        "daysAfterSowing": 73
+      },
+      {
+        "date": "2025-01-26",
+        "ndvi": 0.829,
+        "daysAfterSowing": 74
+      },
+      {
+        "date": "2025-01-27",
+        "ndvi": 0.808,
+        "daysAfterSowing": 75
+      },
+      {
+        "date": "2025-01-28",
+        "ndvi": 0.799,
+        "daysAfterSowing": 76
+      },
+      {
+        "date": "2025-01-29",
+        "ndvi": 0.819,
+        "daysAfterSowing": 77
+      },
+      {
+        "date": "2025-01-30",
+        "ndvi": 0.755,
+        "daysAfterSowing": 78
+      },
+      {
+        "date": "2025-01-31",
+        "ndvi": 0.775,
+        "daysAfterSowing": 79
+      },
+      {
+        "date": "2025-02-01",
+        "ndvi": 0.807,
+        "daysAfterSowing": 80
+      },
+      {
+        "date": "2025-02-02",
+        "ndvi": 0.767,
+        "daysAfterSowing": 81
+      },
+      {
+        "date": "2025-02-03",
+        "ndvi": 0.717,
+        "daysAfterSowing": 82
+      },
+      {
+        "date": "2025-02-04",
+        "ndvi": 0.707,
+        "daysAfterSowing": 83
+      },
+      {
+        "date": "2025-02-05",
+        "ndvi": 0.709,
+        "daysAfterSowing": 84
+      },
+      {
+        "date": "2025-02-06",
+        "ndvi": 0.73,
+        "daysAfterSowing": 85
+      },
+      {
+        "date": "2025-02-07",
+        "ndvi": 0.733,
+        "daysAfterSowing": 86
+      },
+      {
+        "date": "2025-02-08",
+        "ndvi": 0.75,
+        "daysAfterSowing": 87
+      },
+      {
+        "date": "2025-02-09",
+        "ndvi": 0.731,
+        "daysAfterSowing": 88
+      },
+      {
+        "date": "2025-02-10",
+        "ndvi": 0.743,
+        "daysAfterSowing": 89
+      }
+    ]
+  },
+  {
+    "fieldId": "10",
+    "data": [
+      {
+        "date": "2024-11-16",
+        "ndvi": 0.171,
+        "daysAfterSowing": 0
+      },
+      {
+        "date": "2024-11-17",
+        "ndvi": 0.244,
+        "daysAfterSowing": 1
+      },
+      {
+        "date": "2024-11-18",
+        "ndvi": 0.196,
+        "daysAfterSowing": 2
+      },
+      {
+        "date": "2024-11-19",
+        "ndvi": 0.17,
+        "daysAfterSowing": 3
+      },
+      {
+        "date": "2024-11-20",
+        "ndvi": 0.24,
+        "daysAfterSowing": 4
+      },
+      {
+        "date": "2024-11-21",
+        "ndvi": 0.203,
+        "daysAfterSowing": 5
+      },
+      {
+        "date": "2024-11-22",
+        "ndvi": 0.239,
+        "daysAfterSowing": 6
+      },
+      {
+        "date": "2024-11-23",
+        "ndvi": 0.196,
+        "daysAfterSowing": 7
+      },
+      {
+        "date": "2024-11-24",
+        "ndvi": 0.259,
+        "daysAfterSowing": 8
+      },
+      {
+        "date": "2024-11-25",
+        "ndvi": 0.249,
+        "daysAfterSowing": 9
+      },
+      {
+        "date": "2024-11-26",
+        "ndvi": 0.247,
+        "daysAfterSowing": 10
+      },
+      {
+        "date": "2024-11-27",
+        "ndvi": 0.246,
+        "daysAfterSowing": 11
+      },
+      {
+        "date": "2024-11-28",
+        "ndvi": 0.29,
+        "daysAfterSowing": 12
+      },
+      {
+        "date": "2024-11-29",
+        "ndvi": 0.274,
+        "daysAfterSowing": 13
+      },
+      {
+        "date": "2024-11-30",
+        "ndvi": 0.282,
+        "daysAfterSowing": 14
+      },
+      {
+        "date": "2024-12-01",
+        "ndvi": 0.32,
+        "daysAfterSowing": 15
+      },
+      {
+        "date": "2024-12-02",
+        "ndvi": 0.293,
+        "daysAfterSowing": 16
+      },
+      {
+        "date": "2024-12-03",
+        "ndvi": 0.279,
+        "daysAfterSowing": 17
+      },
+      {
+        "date": "2024-12-04",
+        "ndvi": 0.289,
+        "daysAfterSowing": 18
+      },
+      {
+        "date": "2024-12-05",
+        "ndvi": 0.339,
+        "daysAfterSowing": 19
+      },
+      {
+        "date": "2024-12-06",
+        "ndvi": 0.345,
+        "daysAfterSowing": 20
+      },
+      {
+        "date": "2024-12-07",
+        "ndvi": 0.309,
+        "daysAfterSowing": 21
+      },
+      {
+        "date": "2024-12-08",
+        "ndvi": 0.346,
+        "daysAfterSowing": 22
+      },
+      {
+        "date": "2024-12-09",
+        "ndvi": 0.305,
+        "daysAfterSowing": 23
+      },
+      {
+        "date": "2024-12-10",
+        "ndvi": 0.294,
+        "daysAfterSowing": 24
+      },
+      {
+        "date": "2024-12-11",
+        "ndvi": 0.341,
+        "daysAfterSowing": 25
+      },
+      {
+        "date": "2024-12-12",
+        "ndvi": 0.346,
+        "daysAfterSowing": 26
+      },
+      {
+        "date": "2024-12-13",
+        "ndvi": 0.322,
+        "daysAfterSowing": 27
+      },
+      {
+        "date": "2024-12-14",
+        "ndvi": 0.354,
+        "daysAfterSowing": 28
+      },
+      {
+        "date": "2024-12-15",
+        "ndvi": 0.354,
+        "daysAfterSowing": 29
+      },
+      {
+        "date": "2024-12-16",
+        "ndvi": 0.44,
+        "daysAfterSowing": 30
+      },
+      {
+        "date": "2024-12-17",
+        "ndvi": 0.385,
+        "daysAfterSowing": 31
+      },
+      {
+        "date": "2024-12-18",
+        "ndvi": 0.471,
+        "daysAfterSowing": 32
+      },
+      {
+        "date": "2024-12-19",
+        "ndvi": 0.434,
+        "daysAfterSowing": 33
+      },
+      {
+        "date": "2024-12-20",
+        "ndvi": 0.509,
+        "daysAfterSowing": 34
+      },
+      {
+        "date": "2024-12-21",
+        "ndvi": 0.496,
+        "daysAfterSowing": 35
+      },
+      {
+        "date": "2024-12-22",
+        "ndvi": 0.467,
+        "daysAfterSowing": 36
+      },
+      {
+        "date": "2024-12-23",
+        "ndvi": 0.528,
+        "daysAfterSowing": 37
+      },
+      {
+        "date": "2024-12-24",
+        "ndvi": 0.577,
+        "daysAfterSowing": 38
+      },
+      {
+        "date": "2024-12-25",
+        "ndvi": 0.534,
+        "daysAfterSowing": 39
+      },
+      {
+        "date": "2024-12-26",
+        "ndvi": 0.585,
+        "daysAfterSowing": 40
+      },
+      {
+        "date": "2024-12-27",
+        "ndvi": 0.587,
+        "daysAfterSowing": 41
+      },
+      {
+        "date": "2024-12-28",
+        "ndvi": 0.563,
+        "daysAfterSowing": 42
+      },
+      {
+        "date": "2024-12-29",
+        "ndvi": 0.644,
+        "daysAfterSowing": 43
+      },
+      {
+        "date": "2024-12-30",
+        "ndvi": 0.677,
+        "daysAfterSowing": 44
+      },
+      {
+        "date": "2024-12-31",
+        "ndvi": 0.631,
+        "daysAfterSowing": 45
+      },
+      {
+        "date": "2025-01-01",
+        "ndvi": 0.625,
+        "daysAfterSowing": 46
+      },
+      {
+        "date": "2025-01-02",
+        "ndvi": 0.692,
+        "daysAfterSowing": 47
+      },
+      {
+        "date": "2025-01-03",
+        "ndvi": 0.686,
+        "daysAfterSowing": 48
+      },
+      {
+        "date": "2025-01-04",
+        "ndvi": 0.721,
+        "daysAfterSowing": 49
+      },
+      {
+        "date": "2025-01-05",
+        "ndvi": 0.703,
+        "daysAfterSowing": 50
+      },
+      {
+        "date": "2025-01-06",
+        "ndvi": 0.654,
+        "daysAfterSowing": 51
+      },
+      {
+        "date": "2025-01-07",
+        "ndvi": 0.756,
+        "daysAfterSowing": 52
+      },
+      {
+        "date": "2025-01-08",
+        "ndvi": 0.74,
+        "daysAfterSowing": 53
+      },
+      {
+        "date": "2025-01-09",
+        "ndvi": 0.724,
+        "daysAfterSowing": 54
+      },
+      {
+        "date": "2025-01-10",
+        "ndvi": 0.736,
+        "daysAfterSowing": 55
+      },
+      {
+        "date": "2025-01-11",
+        "ndvi": 0.75,
+        "daysAfterSowing": 56
+      },
+      {
+        "date": "2025-01-12",
+        "ndvi": 0.704,
+        "daysAfterSowing": 57
+      },
+      {
+        "date": "2025-01-13",
+        "ndvi": 0.762,
+        "daysAfterSowing": 58
+      },
+      {
+        "date": "2025-01-14",
+        "ndvi": 0.718,
+        "daysAfterSowing": 59
+      },
+      {
+        "date": "2025-01-15",
+        "ndvi": 0.787,
+        "daysAfterSowing": 60
+      },
+      {
+        "date": "2025-01-16",
+        "ndvi": 0.827,
+        "daysAfterSowing": 61
+      },
+      {
+        "date": "2025-01-17",
+        "ndvi": 0.82,
+        "daysAfterSowing": 62
+      },
+      {
+        "date": "2025-01-18",
+        "ndvi": 0.75,
+        "daysAfterSowing": 63
+      },
+      {
+        "date": "2025-01-19",
+        "ndvi": 0.761,
+        "daysAfterSowing": 64
+      },
+      {
+        "date": "2025-01-20",
+        "ndvi": 0.795,
+        "daysAfterSowing": 65
+      },
+      {
+        "date": "2025-01-21",
+        "ndvi": 0.776,
+        "daysAfterSowing": 66
+      },
+      {
+        "date": "2025-01-22",
+        "ndvi": 0.796,
+        "daysAfterSowing": 67
+      },
+      {
+        "date": "2025-01-23",
+        "ndvi": 0.841,
+        "daysAfterSowing": 68
+      },
+      {
+        "date": "2025-01-24",
+        "ndvi": 0.784,
+        "daysAfterSowing": 69
+      },
+      {
+        "date": "2025-01-25",
+        "ndvi": 0.878,
+        "daysAfterSowing": 70
+      },
+      {
+        "date": "2025-01-26",
+        "ndvi": 0.858,
+        "daysAfterSowing": 71
+      },
+      {
+        "date": "2025-01-27",
+        "ndvi": 0.873,
+        "daysAfterSowing": 72
+      },
+      {
+        "date": "2025-01-28",
+        "ndvi": 0.835,
+        "daysAfterSowing": 73
+      },
+      {
+        "date": "2025-01-29",
+        "ndvi": 0.77,
+        "daysAfterSowing": 74
+      },
+      {
+        "date": "2025-01-30",
+        "ndvi": 0.857,
+        "daysAfterSowing": 75
+      },
+      {
+        "date": "2025-01-31",
+        "ndvi": 0.798,
+        "daysAfterSowing": 76
+      },
+      {
+        "date": "2025-02-01",
+        "ndvi": 0.765,
+        "daysAfterSowing": 77
+      },
+      {
+        "date": "2025-02-02",
+        "ndvi": 0.829,
+        "daysAfterSowing": 78
+      },
+      {
+        "date": "2025-02-03",
+        "ndvi": 0.838,
+        "daysAfterSowing": 79
+      },
+      {
+        "date": "2025-02-04",
+        "ndvi": 0.753,
+        "daysAfterSowing": 80
+      },
+      {
+        "date": "2025-02-05",
+        "ndvi": 0.764,
+        "daysAfterSowing": 81
+      },
+      {
+        "date": "2025-02-06",
+        "ndvi": 0.789,
+        "daysAfterSowing": 82
+      },
+      {
+        "date": "2025-02-07",
+        "ndvi": 0.744,
+        "daysAfterSowing": 83
+      },
+      {
+        "date": "2025-02-08",
+        "ndvi": 0.786,
+        "daysAfterSowing": 84
+      },
+      {
+        "date": "2025-02-09",
+        "ndvi": 0.759,
+        "daysAfterSowing": 85
+      },
+      {
+        "date": "2025-02-10",
+        "ndvi": 0.765,
+        "daysAfterSowing": 86
+      },
+      {
+        "date": "2025-02-11",
+        "ndvi": 0.704,
+        "daysAfterSowing": 87
+      },
+      {
+        "date": "2025-02-12",
+        "ndvi": 0.677,
+        "daysAfterSowing": 88
+      },
+      {
+        "date": "2025-02-13",
+        "ndvi": 0.694,
+        "daysAfterSowing": 89
+      }
+    ]
+  }
+]

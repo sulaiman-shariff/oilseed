@@ -1,0 +1,56 @@
+[
+  {
+    "id": "pm-kisan",
+    "name": "Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)",
+    "description": "Income support of ₹6,000 per year to all farmer families",
+    "eligibility": "All landholding farmer families",
+    "benefits": "₹2,000 per installment, 3 times a year",
+    "applicationProcess": "Online through PM-KISAN portal or CSC",
+    "contactInfo": "pmkisan-ict@gov.in, 155261"
+  },
+  {
+    "id": "pmfby",
+    "name": "Pradhan Mantri Fasal Bima Yojana (PMFBY)",
+    "description": "Crop insurance scheme providing financial support to farmers",
+    "eligibility": "All farmers including sharecroppers and tenant farmers",
+    "benefits": "Coverage against crop loss due to natural calamities",
+    "applicationProcess": "Through banks, CSCs, or insurance company agents",
+    "contactInfo": "pmfby@gov.in, 1800-180-1551"
+  },
+  {
+    "id": "nom",
+    "name": "National Oilseeds Mission",
+    "description": "Increase production and productivity of oilseeds",
+    "eligibility": "Farmers growing oilseed crops",
+    "benefits": "Subsidy on seeds, equipment, and technical support",
+    "applicationProcess": "Through state agriculture department",
+    "contactInfo": "Contact district agriculture office"
+  },
+  {
+    "id": "pm-kusum",
+    "name": "PM-KUSUM",
+    "description": "Solar pump and grid-connected solar power for farmers",
+    "eligibility": "All farmers",
+    "benefits": "Subsidy on solar pumps and panels",
+    "applicationProcess": "Through state nodal agency",
+    "contactInfo": "Contact state renewable energy department"
+  },
+  {
+    "id": "kcc",
+    "name": "Kisan Credit Card (KCC)",
+    "description": "Credit facility for farmers at subsidized interest rates",
+    "eligibility": "All farmers with land records",
+    "benefits": "Credit up to ₹3 lakh at 4% interest",
+    "applicationProcess": "Through banks",
+    "contactInfo": "Visit nearest bank branch"
+  },
+  {
+    "id": "shc",
+    "name": "Soil Health Card Scheme",
+    "description": "Free soil testing and health card for farmers",
+    "eligibility": "All farmers",
+    "benefits": "Soil test report with fertilizer recommendations",
+    "applicationProcess": "Through agriculture department or soil testing labs",
+    "contactInfo": "Contact district agriculture office"
+  }
+]

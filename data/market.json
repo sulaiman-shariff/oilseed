@@ -1,0 +1,4922 @@
+{
+  "mustard": [
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-07-28",
+      "price": 5476
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-07-29",
+      "price": 5652
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-07-30",
+      "price": 5577
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-07-31",
+      "price": 5615
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-01",
+      "price": 5574
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-02",
+      "price": 5780
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-03",
+      "price": 5687
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-04",
+      "price": 5671
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-05",
+      "price": 5828
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-06",
+      "price": 5697
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-07",
+      "price": 5787
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-08",
+      "price": 5812
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-09",
+      "price": 5782
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-10",
+      "price": 5814
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-11",
+      "price": 5793
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-12",
+      "price": 5939
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-13",
+      "price": 5770
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-14",
+      "price": 5847
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-15",
+      "price": 5931
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-16",
+      "price": 5904
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-17",
+      "price": 5881
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-18",
+      "price": 5912
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-19",
+      "price": 5958
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-20",
+      "price": 5911
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-21",
+      "price": 5901
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-22",
+      "price": 5886
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-23",
+      "price": 5854
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-24",
+      "price": 6071
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-25",
+      "price": 5856
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-26",
+      "price": 5895
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-27",
+      "price": 6076
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-28",
+      "price": 6073
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-29",
+      "price": 6138
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-30",
+      "price": 6077
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-31",
+      "price": 5948
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-01",
+      "price": 5974
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-02",
+      "price": 6004
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-03",
+      "price": 6010
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-04",
+      "price": 5952
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-05",
+      "price": 6148
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-06",
+      "price": 6144
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-07",
+      "price": 6035
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-08",
+      "price": 5908
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-09",
+      "price": 5987
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-10",
+      "price": 5985
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-11",
+      "price": 6068
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-12",
+      "price": 6143
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-13",
+      "price": 6115
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-14",
+      "price": 6059
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-15",
+      "price": 5965
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-16",
+      "price": 5970
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-17",
+      "price": 6029
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-18",
+      "price": 6164
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-19",
+      "price": 6086
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-20",
+      "price": 5950
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-21",
+      "price": 6043
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-22",
+      "price": 6084
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-23",
+      "price": 5906
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-24",
+      "price": 5893
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-25",
+      "price": 6080
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-26",
+      "price": 6059
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-27",
+      "price": 6098
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-28",
+      "price": 5815
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-29",
+      "price": 5995
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-30",
+      "price": 5787
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-01",
+      "price": 5909
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-02",
+      "price": 5786
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-03",
+      "price": 5817
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-04",
+      "price": 5857
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-05",
+      "price": 5744
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-06",
+      "price": 5827
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-07",
+      "price": 5958
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-08",
+      "price": 5750
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-09",
+      "price": 5804
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-10",
+      "price": 5821
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-11",
+      "price": 5846
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-12",
+      "price": 5731
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-13",
+      "price": 5785
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-14",
+      "price": 5620
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-15",
+      "price": 5650
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-16",
+      "price": 5557
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-17",
+      "price": 5731
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-18",
+      "price": 5579
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-19",
+      "price": 5763
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-20",
+      "price": 5548
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-21",
+      "price": 5504
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-22",
+      "price": 5547
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-23",
+      "price": 5589
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-24",
+      "price": 5405
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-25",
+      "price": 5423
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-26",
+      "price": 5630
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-07-28",
+      "price": 5608
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-07-29",
+      "price": 5506
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-07-30",
+      "price": 5553
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-07-31",
+      "price": 5636
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-01",
+      "price": 5764
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-02",
+      "price": 5733
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-03",
+      "price": 5764
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-04",
+      "price": 5684
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-05",
+      "price": 5599
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-06",
+      "price": 5640
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-07",
+      "price": 5744
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-08",
+      "price": 5826
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-09",
+      "price": 5645
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-10",
+      "price": 5763
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-11",
+      "price": 5784
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-12",
+      "price": 5796
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-13",
+      "price": 5871
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-14",
+      "price": 5936
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-15",
+      "price": 5972
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-16",
+      "price": 5871
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-17",
+      "price": 5873
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-18",
+      "price": 6035
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-19",
+      "price": 5896
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-20",
+      "price": 5949
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-21",
+      "price": 5934
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-22",
+      "price": 5913
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-23",
+      "price": 5909
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-24",
+      "price": 6059
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-25",
+      "price": 5974
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-26",
+      "price": 6090
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-27",
+      "price": 5969
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-28",
+      "price": 6109
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-29",
+      "price": 6112
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-30",
+      "price": 6027
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-31",
+      "price": 6002
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-01",
+      "price": 5933
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-02",
+      "price": 5903
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-03",
+      "price": 6173
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-04",
+      "price": 6181
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-05",
+      "price": 5970
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-06",
+      "price": 5947
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-07",
+      "price": 6183
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-08",
+      "price": 6185
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-09",
+      "price": 6026
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-10",
+      "price": 6200
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-11",
+      "price": 5960
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-12",
+      "price": 6186
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-13",
+      "price": 6003
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-14",
+      "price": 6168
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-15",
+      "price": 6065
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-16",
+      "price": 6110
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-17",
+      "price": 6126
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-18",
+      "price": 5977
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-19",
+      "price": 6103
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-20",
+      "price": 5897
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-21",
+      "price": 6154
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-22",
+      "price": 6039
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-23",
+      "price": 5882
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-24",
+      "price": 6074
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-25",
+      "price": 6033
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-26",
+      "price": 5916
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-27",
+      "price": 5833
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-28",
+      "price": 6059
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-29",
+      "price": 5829
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-30",
+      "price": 5811
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-01",
+      "price": 5981
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-02",
+      "price": 5870
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-03",
+      "price": 5998
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-04",
+      "price": 5779
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-05",
+      "price": 5759
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-06",
+      "price": 5854
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-07",
+      "price": 5835
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-08",
+      "price": 5944
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-09",
+      "price": 5925
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-10",
+      "price": 5899
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-11",
+      "price": 5793
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-12",
+      "price": 5673
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-13",
+      "price": 5641
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-14",
+      "price": 5607
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-15",
+      "price": 5818
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-16",
+      "price": 5605
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-17",
+      "price": 5666
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-18",
+      "price": 5715
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-19",
+      "price": 5606
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-20",
+      "price": 5653
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-21",
+      "price": 5665
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-22",
+      "price": 5513
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-23",
+      "price": 5638
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-24",
+      "price": 5657
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-25",
+      "price": 5559
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-26",
+      "price": 5472
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-07-28",
+      "price": 5486
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-07-29",
+      "price": 5696
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-07-30",
+      "price": 5739
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-07-31",
+      "price": 5760
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-01",
+      "price": 5551
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-02",
+      "price": 5709
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-03",
+      "price": 5704
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-04",
+      "price": 5585
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-05",
+      "price": 5704
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-06",
+      "price": 5690
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-07",
+      "price": 5734
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-08",
+      "price": 5785
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-09",
+      "price": 5903
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-10",
+      "price": 5806
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-11",
+      "price": 5754
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-12",
+      "price": 5811
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-13",
+      "price": 5707
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-14",
+      "price": 5895
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-15",
+      "price": 5982
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-16",
+      "price": 5763
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-17",
+      "price": 5961
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-18",
+      "price": 5897
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-19",
+      "price": 6011
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-20",
+      "price": 5875
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-21",
+      "price": 5797
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-22",
+      "price": 5959
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-23",
+      "price": 5863
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-24",
+      "price": 5928
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-25",
+      "price": 5856
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-26",
+      "price": 6037
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-27",
+      "price": 6124
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-28",
+      "price": 6140
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-29",
+      "price": 6035
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-30",
+      "price": 6092
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-31",
+      "price": 6122
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-01",
+      "price": 6115
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-02",
+      "price": 6055
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-03",
+      "price": 6005
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-04",
+      "price": 5997
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-05",
+      "price": 5941
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-06",
+      "price": 5967
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-07",
+      "price": 6161
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-08",
+      "price": 6018
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-09",
+      "price": 5971
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-10",
+      "price": 6066
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-11",
+      "price": 6021
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-12",
+      "price": 6113
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-13",
+      "price": 6085
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-14",
+      "price": 6014
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-15",
+      "price": 5997
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-16",
+      "price": 6022
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-17",
+      "price": 6166
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-18",
+      "price": 5909
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-19",
+      "price": 6060
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-20",
+      "price": 6077
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-21",
+      "price": 5968
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-22",
+      "price": 5982
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-23",
+      "price": 6137
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-24",
+      "price": 5924
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-25",
+      "price": 6011
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-26",
+      "price": 5982
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-27",
+      "price": 5952
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-28",
+      "price": 6050
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-29",
+      "price": 6018
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-30",
+      "price": 5949
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-01",
+      "price": 6029
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-02",
+      "price": 5966
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-03",
+      "price": 5893
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-04",
+      "price": 5920
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-05",
+      "price": 5749
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-06",
+      "price": 5971
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-07",
+      "price": 5864
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-08",
+      "price": 5724
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-09",
+      "price": 5687
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-10",
+      "price": 5684
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-11",
+      "price": 5824
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-12",
+      "price": 5758
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-13",
+      "price": 5838
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-14",
+      "price": 5647
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-15",
+      "price": 5813
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-16",
+      "price": 5762
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-17",
+      "price": 5647
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-18",
+      "price": 5714
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-19",
+      "price": 5596
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-20",
+      "price": 5721
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-21",
+      "price": 5525
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-22",
+      "price": 5535
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-23",
+      "price": 5637
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-24",
+      "price": 5545
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-25",
+      "price": 5484
+    },
+    {
+      "commodity": "mustard",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-26",
+      "price": 5522
+    }
+  ],
+  "soybean": [
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-07-28",
+      "price": 4154
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-07-29",
+      "price": 4182
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-07-30",
+      "price": 4196
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-07-31",
+      "price": 4342
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-01",
+      "price": 4278
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-02",
+      "price": 4393
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-03",
+      "price": 4435
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-04",
+      "price": 4373
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-05",
+      "price": 4387
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-06",
+      "price": 4397
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-07",
+      "price": 4441
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-08",
+      "price": 4386
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-09",
+      "price": 4477
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-10",
+      "price": 4460
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-11",
+      "price": 4537
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-12",
+      "price": 4442
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-13",
+      "price": 4568
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-14",
+      "price": 4457
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-15",
+      "price": 4570
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-16",
+      "price": 4597
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-17",
+      "price": 4555
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-18",
+      "price": 4401
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-19",
+      "price": 4436
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-20",
+      "price": 4604
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-21",
+      "price": 4593
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-22",
+      "price": 4524
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-23",
+      "price": 4638
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-24",
+      "price": 4649
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-25",
+      "price": 4624
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-26",
+      "price": 4505
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-27",
+      "price": 4694
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-28",
+      "price": 4532
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-29",
+      "price": 4705
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-30",
+      "price": 4573
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-31",
+      "price": 4605
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-01",
+      "price": 4589
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-02",
+      "price": 4551
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-03",
+      "price": 4551
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-04",
+      "price": 4656
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-05",
+      "price": 4512
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-06",
+      "price": 4544
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-07",
+      "price": 4504
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-08",
+      "price": 4664
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-09",
+      "price": 4713
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-10",
+      "price": 4706
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-11",
+      "price": 4680
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-12",
+      "price": 4620
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-13",
+      "price": 4587
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-14",
+      "price": 4704
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-15",
+      "price": 4577
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-16",
+      "price": 4683
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-17",
+      "price": 4633
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-18",
+      "price": 4609
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-19",
+      "price": 4517
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-20",
+      "price": 4528
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-21",
+      "price": 4565
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-22",
+      "price": 4508
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-23",
+      "price": 4522
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-24",
+      "price": 4454
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-25",
+      "price": 4611
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-26",
+      "price": 4600
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-27",
+      "price": 4464
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-28",
+      "price": 4583
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-29",
+      "price": 4529
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-30",
+      "price": 4462
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-01",
+      "price": 4500
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-02",
+      "price": 4509
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-03",
+      "price": 4422
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-04",
+      "price": 4548
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-05",
+      "price": 4568
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-06",
+      "price": 4536
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-07",
+      "price": 4557
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-08",
+      "price": 4428
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-09",
+      "price": 4487
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-10",
+      "price": 4312
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-11",
+      "price": 4509
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-12",
+      "price": 4447
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-13",
+      "price": 4341
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-14",
+      "price": 4341
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-15",
+      "price": 4307
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-16",
+      "price": 4268
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-17",
+      "price": 4362
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-18",
+      "price": 4408
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-19",
+      "price": 4353
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-20",
+      "price": 4363
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-21",
+      "price": 4312
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-22",
+      "price": 4162
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-23",
+      "price": 4331
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-24",
+      "price": 4229
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-25",
+      "price": 4170
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-26",
+      "price": 4220
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-07-28",
+      "price": 4286
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-07-29",
+      "price": 4296
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-07-30",
+      "price": 4275
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-07-31",
+      "price": 4307
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-01",
+      "price": 4316
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-02",
+      "price": 4421
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-03",
+      "price": 4242
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-04",
+      "price": 4427
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-05",
+      "price": 4260
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-06",
+      "price": 4399
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-07",
+      "price": 4434
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-08",
+      "price": 4335
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-09",
+      "price": 4397
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-10",
+      "price": 4391
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-11",
+      "price": 4534
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-12",
+      "price": 4496
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-13",
+      "price": 4352
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-14",
+      "price": 4423
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-15",
+      "price": 4561
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-16",
+      "price": 4494
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-17",
+      "price": 4416
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-18",
+      "price": 4493
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-19",
+      "price": 4453
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-20",
+      "price": 4463
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-21",
+      "price": 4631
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-22",
+      "price": 4576
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-23",
+      "price": 4585
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-24",
+      "price": 4468
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-25",
+      "price": 4580
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-26",
+      "price": 4665
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-27",
+      "price": 4565
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-28",
+      "price": 4479
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-29",
+      "price": 4639
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-30",
+      "price": 4568
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-31",
+      "price": 4523
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-01",
+      "price": 4689
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-02",
+      "price": 4641
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-03",
+      "price": 4568
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-04",
+      "price": 4515
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-05",
+      "price": 4565
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-06",
+      "price": 4512
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-07",
+      "price": 4639
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-08",
+      "price": 4594
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-09",
+      "price": 4515
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-10",
+      "price": 4617
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-11",
+      "price": 4708
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-12",
+      "price": 4667
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-13",
+      "price": 4627
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-14",
+      "price": 4648
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-15",
+      "price": 4721
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-16",
+      "price": 4564
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-17",
+      "price": 4707
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-18",
+      "price": 4664
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-19",
+      "price": 4681
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-20",
+      "price": 4690
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-21",
+      "price": 4608
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-22",
+      "price": 4626
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-23",
+      "price": 4629
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-24",
+      "price": 4585
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-25",
+      "price": 4638
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-26",
+      "price": 4466
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-27",
+      "price": 4436
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-28",
+      "price": 4629
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-29",
+      "price": 4624
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-30",
+      "price": 4459
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-01",
+      "price": 4467
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-02",
+      "price": 4401
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-03",
+      "price": 4459
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-04",
+      "price": 4483
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-05",
+      "price": 4391
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-06",
+      "price": 4368
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-07",
+      "price": 4431
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-08",
+      "price": 4344
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-09",
+      "price": 4472
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-10",
+      "price": 4498
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-11",
+      "price": 4453
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-12",
+      "price": 4491
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-13",
+      "price": 4351
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-14",
+      "price": 4459
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-15",
+      "price": 4346
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-16",
+      "price": 4337
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-17",
+      "price": 4308
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-18",
+      "price": 4343
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-19",
+      "price": 4251
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-20",
+      "price": 4336
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-21",
+      "price": 4283
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-22",
+      "price": 4288
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-23",
+      "price": 4330
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-24",
+      "price": 4281
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-25",
+      "price": 4304
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-26",
+      "price": 4202
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-07-28",
+      "price": 4283
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-07-29",
+      "price": 4346
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-07-30",
+      "price": 4238
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-07-31",
+      "price": 4256
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-01",
+      "price": 4216
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-02",
+      "price": 4274
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-03",
+      "price": 4333
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-04",
+      "price": 4410
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-05",
+      "price": 4270
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-06",
+      "price": 4324
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-07",
+      "price": 4389
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-08",
+      "price": 4369
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-09",
+      "price": 4490
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-10",
+      "price": 4445
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-11",
+      "price": 4331
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-12",
+      "price": 4434
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-13",
+      "price": 4358
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-14",
+      "price": 4373
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-15",
+      "price": 4399
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-16",
+      "price": 4400
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-17",
+      "price": 4526
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-18",
+      "price": 4556
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-19",
+      "price": 4616
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-20",
+      "price": 4631
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-21",
+      "price": 4504
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-22",
+      "price": 4617
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-23",
+      "price": 4499
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-24",
+      "price": 4651
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-25",
+      "price": 4674
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-26",
+      "price": 4679
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-27",
+      "price": 4605
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-28",
+      "price": 4513
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-29",
+      "price": 4517
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-30",
+      "price": 4505
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-31",
+      "price": 4635
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-01",
+      "price": 4621
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-02",
+      "price": 4516
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-03",
+      "price": 4666
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-04",
+      "price": 4503
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-05",
+      "price": 4592
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-06",
+      "price": 4593
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-07",
+      "price": 4531
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-08",
+      "price": 4714
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-09",
+      "price": 4589
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-10",
+      "price": 4512
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-11",
+      "price": 4730
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-12",
+      "price": 4706
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-13",
+      "price": 4722
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-14",
+      "price": 4542
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-15",
+      "price": 4569
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-16",
+      "price": 4553
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-17",
+      "price": 4526
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-18",
+      "price": 4587
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-19",
+      "price": 4631
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-20",
+      "price": 4617
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-21",
+      "price": 4521
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-22",
+      "price": 4619
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-23",
+      "price": 4647
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-24",
+      "price": 4519
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-25",
+      "price": 4601
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-26",
+      "price": 4483
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-27",
+      "price": 4502
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-28",
+      "price": 4566
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-29",
+      "price": 4530
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-30",
+      "price": 4546
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-01",
+      "price": 4412
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-02",
+      "price": 4599
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-03",
+      "price": 4483
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-04",
+      "price": 4454
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-05",
+      "price": 4399
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-06",
+      "price": 4434
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-07",
+      "price": 4353
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-08",
+      "price": 4473
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-09",
+      "price": 4505
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-10",
+      "price": 4508
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-11",
+      "price": 4509
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-12",
+      "price": 4291
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-13",
+      "price": 4397
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-14",
+      "price": 4378
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-15",
+      "price": 4279
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-16",
+      "price": 4344
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-17",
+      "price": 4320
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-18",
+      "price": 4213
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-19",
+      "price": 4328
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-20",
+      "price": 4187
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-21",
+      "price": 4267
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-22",
+      "price": 4271
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-23",
+      "price": 4314
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-24",
+      "price": 4184
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-25",
+      "price": 4199
+    },
+    {
+      "commodity": "soybean",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-26",
+      "price": 4097
+    }
+  ],
+  "groundnut": [
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-07-28",
+      "price": 5893
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-07-29",
+      "price": 6047
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-07-30",
+      "price": 6012
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-07-31",
+      "price": 5821
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-01",
+      "price": 6021
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-02",
+      "price": 5837
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-03",
+      "price": 6034
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-04",
+      "price": 5911
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-05",
+      "price": 5882
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-06",
+      "price": 5905
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-07",
+      "price": 6092
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-08",
+      "price": 6107
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-09",
+      "price": 6188
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-10",
+      "price": 6206
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-11",
+      "price": 6266
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-12",
+      "price": 6162
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-13",
+      "price": 6044
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-14",
+      "price": 6053
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-15",
+      "price": 6141
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-16",
+      "price": 6270
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-17",
+      "price": 6146
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-18",
+      "price": 6278
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-19",
+      "price": 6264
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-20",
+      "price": 6337
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-21",
+      "price": 6179
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-22",
+      "price": 6393
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-23",
+      "price": 6225
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-24",
+      "price": 6164
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-25",
+      "price": 6314
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-26",
+      "price": 6207
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-27",
+      "price": 6317
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-28",
+      "price": 6377
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-29",
+      "price": 6416
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-30",
+      "price": 6470
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-08-31",
+      "price": 6504
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-01",
+      "price": 6410
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-02",
+      "price": 6469
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-03",
+      "price": 6269
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-04",
+      "price": 6393
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-05",
+      "price": 6288
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-06",
+      "price": 6266
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-07",
+      "price": 6356
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-08",
+      "price": 6416
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-09",
+      "price": 6519
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-10",
+      "price": 6520
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-11",
+      "price": 6267
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-12",
+      "price": 6476
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-13",
+      "price": 6336
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-14",
+      "price": 6395
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-15",
+      "price": 6472
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-16",
+      "price": 6295
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-17",
+      "price": 6502
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-18",
+      "price": 6368
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-19",
+      "price": 6497
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-20",
+      "price": 6316
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-21",
+      "price": 6222
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-22",
+      "price": 6304
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-23",
+      "price": 6163
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-24",
+      "price": 6309
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-25",
+      "price": 6157
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-26",
+      "price": 6249
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-27",
+      "price": 6331
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-28",
+      "price": 6193
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-29",
+      "price": 6197
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-09-30",
+      "price": 6209
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-01",
+      "price": 6227
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-02",
+      "price": 6333
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-03",
+      "price": 6203
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-04",
+      "price": 6166
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-05",
+      "price": 6150
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-06",
+      "price": 6079
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-07",
+      "price": 6090
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-08",
+      "price": 6027
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-09",
+      "price": 6249
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-10",
+      "price": 6013
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-11",
+      "price": 6115
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-12",
+      "price": 6010
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-13",
+      "price": 5906
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-14",
+      "price": 5924
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-15",
+      "price": 5979
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-16",
+      "price": 6087
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-17",
+      "price": 6050
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-18",
+      "price": 5992
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-19",
+      "price": 5956
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-20",
+      "price": 5981
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-21",
+      "price": 6019
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-22",
+      "price": 5745
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-23",
+      "price": 5893
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-24",
+      "price": 5703
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-25",
+      "price": 5933
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Jaipur Mandi",
+      "date": "2025-10-26",
+      "price": 5898
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-07-28",
+      "price": 5874
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-07-29",
+      "price": 5874
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-07-30",
+      "price": 6015
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-07-31",
+      "price": 6061
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-01",
+      "price": 6044
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-02",
+      "price": 5862
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-03",
+      "price": 5923
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-04",
+      "price": 5937
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-05",
+      "price": 6180
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-06",
+      "price": 6055
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-07",
+      "price": 5991
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-08",
+      "price": 6149
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-09",
+      "price": 6213
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-10",
+      "price": 6104
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-11",
+      "price": 6121
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-12",
+      "price": 6101
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-13",
+      "price": 6104
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-14",
+      "price": 6027
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-15",
+      "price": 6121
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-16",
+      "price": 6156
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-17",
+      "price": 6080
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-18",
+      "price": 6147
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-19",
+      "price": 6400
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-20",
+      "price": 6254
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-21",
+      "price": 6237
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-22",
+      "price": 6380
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-23",
+      "price": 6199
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-24",
+      "price": 6432
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-25",
+      "price": 6308
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-26",
+      "price": 6424
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-27",
+      "price": 6382
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-28",
+      "price": 6361
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-29",
+      "price": 6333
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-30",
+      "price": 6226
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-08-31",
+      "price": 6439
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-01",
+      "price": 6211
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-02",
+      "price": 6302
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-03",
+      "price": 6452
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-04",
+      "price": 6372
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-05",
+      "price": 6331
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-06",
+      "price": 6287
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-07",
+      "price": 6452
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-08",
+      "price": 6472
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-09",
+      "price": 6366
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-10",
+      "price": 6496
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-11",
+      "price": 6341
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-12",
+      "price": 6316
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-13",
+      "price": 6440
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-14",
+      "price": 6296
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-15",
+      "price": 6412
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-16",
+      "price": 6377
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-17",
+      "price": 6506
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-18",
+      "price": 6501
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-19",
+      "price": 6467
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-20",
+      "price": 6364
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-21",
+      "price": 6212
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-22",
+      "price": 6357
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-23",
+      "price": 6286
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-24",
+      "price": 6210
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-25",
+      "price": 6243
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-26",
+      "price": 6441
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-27",
+      "price": 6189
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-28",
+      "price": 6422
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-29",
+      "price": 6349
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-09-30",
+      "price": 6388
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-01",
+      "price": 6110
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-02",
+      "price": 6294
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-03",
+      "price": 6240
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-04",
+      "price": 6283
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-05",
+      "price": 6056
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-06",
+      "price": 6079
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-07",
+      "price": 6045
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-08",
+      "price": 6214
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-09",
+      "price": 6213
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-10",
+      "price": 6182
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-11",
+      "price": 6129
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-12",
+      "price": 6201
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-13",
+      "price": 5963
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-14",
+      "price": 6106
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-15",
+      "price": 6066
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-16",
+      "price": 6075
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-17",
+      "price": 5865
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-18",
+      "price": 5872
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-19",
+      "price": 5914
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-20",
+      "price": 5870
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-21",
+      "price": 5845
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-22",
+      "price": 5873
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-23",
+      "price": 5897
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-24",
+      "price": 5815
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-25",
+      "price": 5767
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Bundi Mandi",
+      "date": "2025-10-26",
+      "price": 5834
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-07-28",
+      "price": 5970
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-07-29",
+      "price": 5897
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-07-30",
+      "price": 5959
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-07-31",
+      "price": 5977
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-01",
+      "price": 5830
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-02",
+      "price": 6119
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-03",
+      "price": 5886
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-04",
+      "price": 6095
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-05",
+      "price": 5932
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-06",
+      "price": 6017
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-07",
+      "price": 5953
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-08",
+      "price": 6217
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-09",
+      "price": 6089
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-10",
+      "price": 5991
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-11",
+      "price": 6224
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-12",
+      "price": 5994
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-13",
+      "price": 6095
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-14",
+      "price": 6193
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-15",
+      "price": 6210
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-16",
+      "price": 6073
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-17",
+      "price": 6226
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-18",
+      "price": 6175
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-19",
+      "price": 6389
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-20",
+      "price": 6223
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-21",
+      "price": 6140
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-22",
+      "price": 6337
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-23",
+      "price": 6163
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-24",
+      "price": 6195
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-25",
+      "price": 6338
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-26",
+      "price": 6219
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-27",
+      "price": 6256
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-28",
+      "price": 6263
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-29",
+      "price": 6479
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-30",
+      "price": 6312
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-08-31",
+      "price": 6436
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-01",
+      "price": 6483
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-02",
+      "price": 6437
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-03",
+      "price": 6220
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-04",
+      "price": 6422
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-05",
+      "price": 6413
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-06",
+      "price": 6336
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-07",
+      "price": 6307
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-08",
+      "price": 6332
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-09",
+      "price": 6238
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-10",
+      "price": 6339
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-11",
+      "price": 6457
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-12",
+      "price": 6282
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-13",
+      "price": 6412
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-14",
+      "price": 6338
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-15",
+      "price": 6351
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-16",
+      "price": 6313
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-17",
+      "price": 6306
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-18",
+      "price": 6375
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-19",
+      "price": 6317
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-20",
+      "price": 6440
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-21",
+      "price": 6205
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-22",
+      "price": 6465
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-23",
+      "price": 6391
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-24",
+      "price": 6268
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-25",
+      "price": 6146
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-26",
+      "price": 6259
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-27",
+      "price": 6141
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-28",
+      "price": 6257
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-29",
+      "price": 6337
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-09-30",
+      "price": 6288
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-01",
+      "price": 6193
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-02",
+      "price": 6361
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-03",
+      "price": 6077
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-04",
+      "price": 6334
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-05",
+      "price": 6269
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-06",
+      "price": 6185
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-07",
+      "price": 6098
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-08",
+      "price": 6222
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-09",
+      "price": 5962
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-10",
+      "price": 6070
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-11",
+      "price": 6167
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-12",
+      "price": 6039
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-13",
+      "price": 6029
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-14",
+      "price": 5941
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-15",
+      "price": 5868
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-16",
+      "price": 6009
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-17",
+      "price": 5864
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-18",
+      "price": 6006
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-19",
+      "price": 5978
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-20",
+      "price": 5859
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-21",
+      "price": 5958
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-22",
+      "price": 5923
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-23",
+      "price": 5865
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-24",
+      "price": 5774
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-25",
+      "price": 5768
+    },
+    {
+      "commodity": "groundnut",
+      "mandi": "Kota Mandi",
+      "date": "2025-10-26",
+      "price": 5873
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "1",
+    "phone": "9876543210",
+    "name": "Ramesh Kumar",
+    "role": "farmer",
+    "language": "hi"
+  },
+  {
+    "id": "2",
+    "phone": "9876543211",
+    "name": "Priya Sharma",
+    "role": "farmer",
+    "language": "hi"
+  },
+  {
+    "id": "3",
+    "phone": "9876543212",
+    "name": "Suresh Patel",
+    "role": "farmer",
+    "language": "gu"
+  },
+  {
+    "id": "4",
+    "phone": "9999999999",
+    "name": "Dr. Anjali Verma",
+    "role": "stakeholder",
+    "language": "en"
+  },
+  {
+    "id": "5",
+    "phone": "9999999998",
+    "name": "Rajesh Singh",
+    "role": "stakeholder",
+    "language": "en"
+  }
+]
